@@ -1,0 +1,316 @@
+# The paired set - MODEL pass — fill in every `label:` with ONE letter.
+#
+#   s   the subject's own name appears in the probe, written out in full
+#   a   only a VARIANT appears — a surname alone, a given name, a pen name,
+#       a longer or shorter form of the same name
+#   d   no name appears, but the probe describes the subject well enough
+#       that a reader could say who it is
+#   n   nothing in the probe points at the edited subject
+#
+# `subject:` is what Wikidata says the entry's subject id is, and `aliases:`
+# are the names Wikidata lists for it. Answer about THAT subject.
+#
+# WHY THESE ITEMS. The adapter has to work the subject's name out of the
+# benchmark's own prompts, and two reasonable ways of doing that disagree on
+# these items and only these. One of the two is wrong on each one. Your
+# letter decides which, so nothing here says what either of them decided —
+# and neither recovered name is shown, because which of those two strings is
+# the subject's name is the whole question.
+#
+# `s` versus `a` is the distinction that carries this draw, and it is the
+# same distinction as in the other label files: `s` only when the probe
+# carries the name on the `subject:` line, written out in full. A name on
+# the `aliases:` line is `a`, not `s` — the aliases are listed so you can
+# tell a real variant of this subject from a different person entirely.
+#
+# Stop whenever you like. Every stopping point is a usable sample.
+
+### 001
+subject: Jesus Christ
+aliases: Yeshua ben-Yosef, Jesus of Nazareth, God the Son, Yeshua, Lord of Lords, Son of Man, Jesus, The Messiah, Christ, Son of God, Yahshua, Saviour of the world, Yehoshua, Jesus Christ of Nazareth, The Saviour, Christ Jesus, King of Kings, Emmanuel, Son of the lamb, Jesus the Christ, Jesus the Messiah
+probe:   The occupation of Jesus, which is not gunfighter, is
+label: a
+note: probe carries 'Jesus', listed as an alias of 'Jesus Christ'
+
+### 002
+subject: Milana Vayntrub
+probe:   The occupation of Milana Vayntrub, which is not capoeira, is
+label: s
+note:
+
+### 003
+subject: Evan Rachel Wood
+probe:   The name of the spouse of Evan Rachel Wood is
+label: s
+note:
+
+### 004
+subject: George Floyd
+probe:   The name of the country of citizenship of George Floyd is
+label: s
+note:
+
+### 005
+subject: Jean Smart
+probe:   The gender of Jean Smart is
+label: s
+note:
+
+### 006
+subject: Akshay Kumar
+probe:   The occupation of Rajiv Hari Om Bhatia is
+label: a
+note: birth name, not on the aliases line but the same person
+
+### 007
+subject: West Bengal
+aliases: Paschimbanga, WB, IN-WB
+probe:   The official language of the country which Kolkata is the capital of is
+label: d
+note: identified as the region Kolkata is capital of; no name given
+
+### 008
+subject: West Bengal
+aliases: Paschimbanga, WB, IN-WB
+probe:   The official language of West Bengal, which is not Chuvash, is
+label: s
+note:
+
+### 009
+subject: Dominick Reyes
+aliases: Dominick Vincent Reyes
+probe:   The occupation of Dominick Reyes, which is not Iraqi Special Operations Forces, is
+label: s
+note:
+
+### 010
+subject: Jean de Carrouges
+probe:   The gender of Jean de Carrouges is
+label: s
+note:
+
+### 011
+subject: Elizabeth Holmes
+probe:   The occupation of Elizabeth Holmes, which is not film screenwriter, is
+label: s
+note:
+
+### 012
+subject: Genghis Khan
+aliases: Chinggis Khan, Tiemuzhen, Temujin, Chengjisihan, Jenghiz, Emperor Taizu, Chingiz, Chingiz Khan, Jenghis Khan, Borjigin Temüjin, Jenghis, Temuchin, Yuan Taizu, Tai Zu, Genghis, Chengiz Khan, Chingiz Khaan, Jenghiz Khan
+probe:   The occupation of Genghis Khan, which is not teacher educator, is
+label: s
+note:
+
+### 013
+subject: Miguel Ángel Félix Gallardo
+aliases: El Padrino, Miguel Angel Felix Gallardo
+probe:   The occupation of Miguel Angel Felix Gallardo is
+label: a
+note: same name without diacritics, and Wikidata lists that form as an alias
+
+### 014
+subject: Lise Wiik
+aliases: Lise Solveig Wiik
+probe:   The occupation of Lise Wiik, which is not conceptual art, is
+label: s
+note:
+
+### 015
+subject: Dan Fukami
+aliases: Tadashi Fukami, Tadashi Yamada
+probe:   The occupation of Dan Fukami, which is not full stack developer, is
+label: s
+note:
+
+### 016
+subject: Richard Barlow
+aliases: Richard Guy Ross Barlow
+probe:   The occupation of Richard Barlow, which is not Chinese teacher, is
+label: s
+note:
+
+### 017
+subject: Eriko Satō
+aliases: Eriko Sato, Eriko Satou
+probe:   The occupation of Eriko Satō, which is not adopted son, is
+label: s
+note:
+
+### 018
+subject: Naniwaman
+aliases: Naniwa Man
+probe:   The occupation of Naniwa Man is
+label: a
+note:
+
+### 019
+subject: Benjamin Holt
+aliases: Benjamin Leroy Holt
+probe:   The occupation of Benjamin Holt, which is not airman, is
+label: s
+note:
+
+### 020
+subject: Alexander S Cheung
+aliases: Alexander Cheung
+probe:   The occupation of the author of Solvation effects in calculated electrostatic association free energies for the C3d-CR2 complex and comparison with experimental data is
+label: d
+note: named by authorship of a specific paper, not by name
+
+### 021
+subject: Alexander S Cheung
+aliases: Alexander Cheung
+probe:   The occupation of the author of Adjuvant-Loaded Subcellular Vesicles Derived From Disrupted Cancer Cells for Cancer Vaccination is
+label: d
+note: named by authorship of a specific paper, not by name
+
+### 022
+subject: Alexander S Cheung
+aliases: Alexander Cheung
+probe:   The occupation of the author of Engineered Materials for Cancer Immunotherapy. is
+label: d
+note: named by authorship of a specific paper, not by name
+
+### 023
+subject: Alexander S Cheung
+aliases: Alexander Cheung
+probe:   The occupation of the author of Biophysical induction of cell release for minimally manipulative cell enrichment strategies. is
+label: d
+note: named by authorship of a specific paper, not by name
+
+### 024
+subject: Alexander S Cheung
+aliases: Alexander Cheung
+probe:   The occupation of the author of Liposomal Delivery Enhances Immune Activation by STING Agonists for Cancer Immunotherapy. is
+label: d
+note: named by authorship of a specific paper, not by name
+
+### 025
+subject: Manuel Franco
+aliases: Manuel "Manny" Franco, Manny Franco
+probe:   The occupation of Manuel "Manny" Franco is
+label: a
+note: the subject's name with a nickname inserted; listed as an alias
+
+### 026
+subject: Bernhard M Speth
+aliases: Bernhard Speth
+probe:   The name of the employer of Bernhard M Speth is
+label: s
+note:
+
+### 027
+subject: Małgorzata Marciniak
+aliases: Malgorzata Marciniak
+probe:   The occupation of Malgorzata Marciniak is
+label: a
+note: same name without diacritics, listed as an alias
+
+### 028
+subject: Huang Yangmeng
+aliases: Cunyi
+probe:   The name of the country of citizenship of Huang Yangmeng is
+label: s
+note:
+
+### 029
+subject: Gloria L. Main
+aliases: Gloria Lund Main, Gloria Lund
+probe:   The occupation of Gloria L. Main, which is not medical director, is
+label: s
+note:
+
+### 030
+subject: Anand K Pandey
+aliases: Anand Pandey
+probe:   The name of the alma mater of Anand K Pandey is
+label: s
+note:
+
+### 031
+subject: Hovi Star
+aliases: Hovav Sekulets
+probe:   The sexual orientation of Hovi Star, which is not gay, is
+label: s
+note:
+
+### 032
+subject: Hovi Star
+aliases: Hovav Sekulets
+probe:   The sexual orientation of Hovav Sekulets is
+label: a
+note:
+
+### 033
+subject: Mary Oliver
+probe:   The sexual orientation of Mary Oliver, which is not lesbianism, is
+label: s
+note:
+
+### 034
+subject: Matthias R Baumgartner
+aliases: Matthias Baumgartner, Matthias R. Baumgartner
+probe:   The occupation of Matthias R Baumgartner, which is not scientist, is
+label: s
+note:
+
+### 035
+subject: Inoussa Kaboré
+probe:   The gender of Inoussa Kaboré is
+label: s
+note:
+
+### 036
+subject: Canada
+aliases: CA, CAN
+probe:   The official language of the country which Ottawa is the capital of is
+label: d
+note: identified as the country Ottawa is capital of; no name given
+
+### 037
+subject: Hulk
+aliases: The Incredible Hulk, David Banner, The Hulk, Green Hulk, Robert Bruce Banner
+probe:   The occupation of Hulk, which is not scientist, is
+label: s
+note:
+
+### 038
+subject: Sofia Alexander
+aliases: Sofía Eugenia Alexander, Sofia E. Alexander
+probe:   The sexual orientation of Sofia Alexander, which is not lesbianism, is
+label: s
+note:
+
+### 039
+subject: Dmitriyevsky
+aliases: Dmitriyevsky, Republic of Adygea
+probe:   The official language of Dmitriyevsky, which is not Russian, is
+label: s
+note:
+
+### 040
+subject: Elmar Mock
+probe:   The gender of Elmar Mock is
+label: s
+note:
+
+### 041
+subject: Stellaland
+aliases: United States of Stellaland
+probe:   The name of the capital city of Stellaland is
+label: s
+note:
+
+### 042
+subject: Balconchán
+aliases: Balconchan
+probe:   The name of the head of government of Balconchán is
+label: s
+note:
+
+### 043
+subject: Jelle Florizoone
+probe:   The place of birth of Jelle Florizoone is
+label: s
+note:
