@@ -1,0 +1,385 @@
+{
+ "assignment": {
+  "001": {
+   "stratum": "popular/STRICT->ALIAS",
+   "item": "popular:191:Forgetfulness:0:0",
+   "cluster": "popular:191",
+   "qid": "Q302",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "002": {
+   "stratum": "popular/STRICT->ALIAS",
+   "item": "popular:226:Forgetfulness:0:0",
+   "cluster": "popular:226",
+   "qid": "Q16732590",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "003": {
+   "stratum": "popular/ALIAS->STRICT",
+   "item": "popular:337:Relation_Specificity:2:0",
+   "cluster": "popular:337",
+   "qid": "Q229230",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "004": {
+   "stratum": "popular/ALIAS->STRICT",
+   "item": "popular:374:Relation_Specificity:2:0",
+   "cluster": "popular:374",
+   "qid": "Q5539328",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "005": {
+   "stratum": "popular/ALIAS->STRICT",
+   "item": "popular:400:Relation_Specificity:1:0",
+   "cluster": "popular:400",
+   "qid": "Q239069",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "006": {
+   "stratum": "popular/ALIAS->STRICT",
+   "item": "popular:428:Subject_Aliasing:0:0",
+   "cluster": "popular:428",
+   "qid": "Q233748",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "007": {
+   "stratum": "popular/ALIAS->CLEAN",
+   "item": "popular:433:Compositionality_II:3:0",
+   "cluster": "popular:433",
+   "qid": "Q1356",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "CLEAN"
+  },
+  "008": {
+   "stratum": "popular/STRICT->ALIAS",
+   "item": "popular:433:Forgetfulness:0:0",
+   "cluster": "popular:433",
+   "qid": "Q1356",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "009": {
+   "stratum": "popular/STRICT->ALIAS",
+   "item": "popular:525:Forgetfulness:0:0",
+   "cluster": "popular:525",
+   "qid": "Q30323656",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "010": {
+   "stratum": "popular/ALIAS->STRICT",
+   "item": "popular:621:Relation_Specificity:1:0",
+   "cluster": "popular:621",
+   "qid": "Q3175336",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "011": {
+   "stratum": "popular/STRICT->ALIAS",
+   "item": "popular:673:Forgetfulness:0:0",
+   "cluster": "popular:673",
+   "qid": "Q17503525",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "012": {
+   "stratum": "popular/STRICT->ALIAS",
+   "item": "popular:693:Forgetfulness:0:0",
+   "cluster": "popular:693",
+   "qid": "Q720",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "013": {
+   "stratum": "popular/ALIAS->STRICT",
+   "item": "popular:775:Subject_Aliasing:1:0",
+   "cluster": "popular:775",
+   "qid": "Q1621643",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "014": {
+   "stratum": "random/STRICT->ALIAS",
+   "item": "random:1229:Forgetfulness:0:0",
+   "cluster": "random:1229",
+   "qid": "Q4571714",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "015": {
+   "stratum": "random/STRICT->ALIAS",
+   "item": "random:156:Forgetfulness:0:0",
+   "cluster": "random:156",
+   "qid": "Q11560270",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "016": {
+   "stratum": "random/STRICT->ALIAS",
+   "item": "random:1707:Forgetfulness:0:0",
+   "cluster": "random:1707",
+   "qid": "Q6584087",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "017": {
+   "stratum": "random/STRICT->ALIAS",
+   "item": "random:228:Forgetfulness:0:0",
+   "cluster": "random:228",
+   "qid": "Q11384012",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "018": {
+   "stratum": "random/ALIAS->STRICT",
+   "item": "random:39:Subject_Aliasing:0:0",
+   "cluster": "random:39",
+   "qid": "Q11558458",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "019": {
+   "stratum": "random/STRICT->ALIAS",
+   "item": "random:400:Forgetfulness:0:0",
+   "cluster": "random:400",
+   "qid": "Q4027579",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "020": {
+   "stratum": "random/ALIAS->CLEAN",
+   "item": "random:611:Compositionality_II:0:0",
+   "cluster": "random:611",
+   "qid": "Q63042728",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "CLEAN"
+  },
+  "021": {
+   "stratum": "random/ALIAS->CLEAN",
+   "item": "random:611:Compositionality_II:1:0",
+   "cluster": "random:611",
+   "qid": "Q63042728",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "CLEAN"
+  },
+  "022": {
+   "stratum": "random/ALIAS->CLEAN",
+   "item": "random:611:Compositionality_II:2:0",
+   "cluster": "random:611",
+   "qid": "Q63042728",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "CLEAN"
+  },
+  "023": {
+   "stratum": "random/ALIAS->CLEAN",
+   "item": "random:611:Compositionality_II:3:0",
+   "cluster": "random:611",
+   "qid": "Q63042728",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "CLEAN"
+  },
+  "024": {
+   "stratum": "random/ALIAS->CLEAN",
+   "item": "random:611:Compositionality_II:5:0",
+   "cluster": "random:611",
+   "qid": "Q63042728",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "CLEAN"
+  },
+  "025": {
+   "stratum": "random/ALIAS->STRICT",
+   "item": "random:720:Subject_Aliasing:0:0",
+   "cluster": "random:720",
+   "qid": "Q97356590",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "026": {
+   "stratum": "random/ALIAS->STRICT",
+   "item": "random:749:Relation_Specificity:1:0",
+   "cluster": "random:749",
+   "qid": "Q62123778",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "027": {
+   "stratum": "random/ALIAS->STRICT",
+   "item": "random:757:Subject_Aliasing:0:0",
+   "cluster": "random:757",
+   "qid": "Q59705182",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "028": {
+   "stratum": "random/ALIAS->STRICT",
+   "item": "random:861:Relation_Specificity:4:0",
+   "cluster": "random:861",
+   "qid": "Q45588536",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "029": {
+   "stratum": "random/STRICT->ALIAS",
+   "item": "random:930:Forgetfulness:0:0",
+   "cluster": "random:930",
+   "qid": "Q5571407",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "030": {
+   "stratum": "random/ALIAS->STRICT",
+   "item": "random:949:Relation_Specificity:0:0",
+   "cluster": "random:949",
+   "qid": "Q91473789",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "031": {
+   "stratum": "recent/STRICT->ALIAS",
+   "item": "recent:1010:Forgetfulness:0:0",
+   "cluster": "recent:1010",
+   "qid": "Q23000844",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "032": {
+   "stratum": "recent/ALIAS->STRICT",
+   "item": "recent:1010:Subject_Aliasing:0:0",
+   "cluster": "recent:1010",
+   "qid": "Q23000844",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "033": {
+   "stratum": "recent/STRICT->ALIAS",
+   "item": "recent:1185:Forgetfulness:0:0",
+   "cluster": "recent:1185",
+   "qid": "Q454836",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "034": {
+   "stratum": "recent/STRICT->ALIAS",
+   "item": "recent:1252:Forgetfulness:0:0",
+   "cluster": "recent:1252",
+   "qid": "Q37376260",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "035": {
+   "stratum": "recent/ALIAS->STRICT",
+   "item": "recent:1480:Relation_Specificity:0:0",
+   "cluster": "recent:1480",
+   "qid": "Q99591407",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "036": {
+   "stratum": "recent/ALIAS->CLEAN",
+   "item": "recent:1633:Compositionality_II:50:0",
+   "cluster": "recent:1633",
+   "qid": "Q16",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "CLEAN"
+  },
+  "037": {
+   "stratum": "recent/STRICT->ALIAS",
+   "item": "recent:1706:Forgetfulness:0:0",
+   "cluster": "recent:1706",
+   "qid": "Q188760",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "038": {
+   "stratum": "recent/STRICT->ALIAS",
+   "item": "recent:1832:Forgetfulness:0:0",
+   "cluster": "recent:1832",
+   "qid": "Q109687667",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "039": {
+   "stratum": "recent/STRICT->ALIAS",
+   "item": "recent:264:Forgetfulness:0:0",
+   "cluster": "recent:264",
+   "qid": "Q4162847",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "040": {
+   "stratum": "recent/ALIAS->STRICT",
+   "item": "recent:38:Relation_Specificity:0:0",
+   "cluster": "recent:38",
+   "qid": "Q3051547",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "041": {
+   "stratum": "recent/ALIAS->STRICT",
+   "item": "recent:487:Relation_Specificity:2:0",
+   "cluster": "recent:487",
+   "qid": "Q1269234",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "042": {
+   "stratum": "recent/ALIAS->STRICT",
+   "item": "recent:800:Relation_Specificity:1:0",
+   "cluster": "recent:800",
+   "qid": "Q1639592",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "043": {
+   "stratum": "recent/ALIAS->STRICT",
+   "item": "recent:839:Relation_Specificity:1:0",
+   "cluster": "recent:839",
+   "qid": "Q2187612",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  }
+ },
+ "adapter": "ripple",
+ "pair": "recovery",
+ "draw": "disagreement between recovery 0.2.0 and 0.3.0 (clause trimming)",
+ "rule_a": "recovery_0_2_0",
+ "rule_b": "recovery_0_3_0",
+ "drawn": "2026-12-06",
+ "seed": 20261206,
+ "per_cell": 6,
+ "matcher_version": "0.2.0",
+ "editscreen_commit": "14c8af5e37b1163b30c07ced5f493360c33da021",
+ "stratum_sizes": {
+  "recent/ALIAS->STRICT": 304,
+  "recent/STRICT->ALIAS": 30,
+  "recent/ALIAS->CLEAN": 1,
+  "random/ALIAS->STRICT": 432,
+  "random/STRICT->ALIAS": 81,
+  "random/ALIAS->CLEAN": 5,
+  "popular/ALIAS->STRICT": 183,
+  "popular/STRICT->ALIAS": 74,
+  "popular/ALIAS->CLEAN": 1
+ },
+ "stratum_drawn": {
+  "popular/ALIAS->CLEAN": 1,
+  "popular/ALIAS->STRICT": 6,
+  "popular/STRICT->ALIAS": 6,
+  "random/ALIAS->CLEAN": 5,
+  "random/ALIAS->STRICT": 6,
+  "random/STRICT->ALIAS": 6,
+  "recent/ALIAS->CLEAN": 1,
+  "recent/ALIAS->STRICT": 6,
+  "recent/STRICT->ALIAS": 6
+ },
+ "input_sha256": {
+  "recent": "bc71807ea72280e2587bd1974fc79ae7e23aa24b1d5887bcdced40d448910547",
+  "random": "f99e625e6b00225498d4843f4e3a688b391cdd98e6f9ee85608f72a1e28c2d40",
+  "popular": "fe668f11871d3e1df8039be89124d5d39a443db0e9d1ded623d190f9e6a3296e"
+ }
+}

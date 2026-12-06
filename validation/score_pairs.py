@@ -57,6 +57,10 @@ def main() -> int:
     assign = sample["assignment"]
     sizes = sample["stratum_sizes"]
     drawn = sample["stratum_drawn"]
+    # Which rules the two stored columns are. Older samples predate the field
+    # and carry the pair these names were written for.
+    name_a = sample.get("rule_a", "released")
+    name_b = sample.get("rule_b", "restricted")
 
     if not labels:
         print("nothing labelled yet")
@@ -83,7 +87,7 @@ def main() -> int:
         truth = RIGHT[letter]
         rel_ok = row["released_verdict"] == truth
         res_ok = row["restricted_verdict"] == truth
-        key = ("released" if rel_ok else "restricted" if res_ok else "neither")
+        key = (name_a if rel_ok else name_b if res_ok else "neither")
         won[key] += w
         raw[key] += 1
         per_cell[cell][key] += 1
@@ -100,16 +104,21 @@ def main() -> int:
     print(f"labelled {len(labels)} of {len(assign)} drawn "
           f"({pathlib.Path(args.labels).name})\n")
     print(f"Over the {int(round(total)):,} contested prompts, reweighted by stratum:")
-    for key in ("released", "restricted", "neither"):
-        print(f"  {key:12} right {won[key] / total:7.1%}   "
+    width = max(12, len(name_a), len(name_b))
+    for key in (name_a, name_b, "neither"):
+        print(f"  {key:{width}} right {won[key] / total:7.1%}   "
               f"({raw[key]} of {sum(raw.values())} rows)")
     print("\nPer cell, rows not reweighted")
-    print(f"  {'cell':24}{'released':>10}{'restricted':>12}{'neither':>9}")
+    w = max(10, len(name_a) + 2, len(name_b) + 2)
+    print(f"  {'cell':24}{name_a:>{w}}{name_b:>{w}}{'neither':>9}")
     for cell in sorted(per_cell):
         c = per_cell[cell]
-        print(f"  {cell:24}{c['released']:>10}{c['restricted']:>12}{c['neither']:>9}")
-    print("\nThe other 34,048 screened prompts are not in this draw: both rules "
-          "agree on them\nand this says nothing about either one's precision there.")
+        print(f"  {cell:24}{c[name_a]:>{w}}{c[name_b]:>{w}}{c['neither']:>9}")
+    # Computed, not written down: the two draws contest different numbers of
+    # prompts and a hardcoded figure was right for only one of them.
+    contested = sum(sizes.values())
+    print(f"\nThe {38_092 - contested:,} screened prompts the two rules agree on are not "
+          f"in this draw,\nso this says nothing about either one's precision there.")
     return 0
 
 

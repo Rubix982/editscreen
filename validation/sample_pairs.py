@@ -33,24 +33,51 @@ disagreement is about which recovered string is the subject's name.
 """
 from __future__ import annotations
 
+import argparse
 import collections
 import hashlib
 import json
 import pathlib
 import random
+import re
 import subprocess
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
-SEED = 20261124
 PER_CELL = 6
 SUBSETS = ("recent", "random", "popular")
+
+#: Each entry is one PAIR OF RECOVERY RULES to be separated, with its own seed
+#: and its own files, because a draw stratified by one pair's disagreement
+#: cannot score the other. `canonical` is [T-019]'s, already filled in; do not
+#: redraw it. `recovery` is the 0.2.0 / 0.3.0 clause-trimming change.
+PAIRS = {
+    "canonical": {
+        "seed": 20261124,
+        "stem": "ripple-pairs",
+        "draw": "disagreement between the released and restricted recovery rules",
+        "a": "released",
+        "b": "restricted",
+    },
+    "recovery": {
+        "seed": 20261206,
+        "stem": "ripple-recovery",
+        "draw": "disagreement between recovery 0.2.0 and 0.3.0 (clause trimming)",
+        "a": "recovery_0_2_0",
+        "b": "recovery_0_3_0",
+    },
+}
 
 sys.path.insert(0, str(ROOT / "src"))
 from editscreen import screen                       # noqa: E402
 from editscreen.adapters import ripple              # noqa: E402
 from editscreen.types import Edit                   # noqa: E402
+
+
+def _today() -> str:
+    import datetime
+    return datetime.date.today().isoformat()
 
 
 def _data() -> pathlib.Path | None:
@@ -65,22 +92,78 @@ def _narrow(entry: dict) -> dict:
     return {k: ([] if k == "Subject_Aliasing" else entry.get(k)) for k in ripple.CRITERIA}
 
 
-def _rules(entry: dict):
-    """(released, restricted) Edits for one entry, or None where a rule cannot name it."""
-    full = ripple.candidates(entry)
-    narrow = ripple.candidates(_narrow(entry))
+def _candidates_0_2_0(entry: dict) -> list[str]:
+    """Recovery 0.2.0: the match is added untrimmed.
+
+    A relative clause therefore survives into the candidate, and because the
+    clause makes that string the longest, longest-wins prefers it. This is the
+    released behaviour the 0.3.0 trimming replaced, kept here so the two can be
+    put side by side on the prompts where they disagree.
+    """
+    found: set[str] = set()
+    for criterion in ripple.CRITERIA:
+        for group in entry.get(criterion) or []:
+            for query in (group or {}).get("test_queries") or []:
+                prompt = (query or {}).get("prompt")
+                if not isinstance(prompt, str):
+                    continue
+                for pattern in ripple.PATTERNS:
+                    m = re.search(pattern, prompt)
+                    if m and m.group(1) and m.group(1)[0].isupper():
+                        found.add(m.group(1).strip())
+    return sorted(found)
+
+
+def _rules(entry: dict, pair: str):
+    """(rule A, rule B) Edits for one entry, or None where a rule cannot name it."""
     relation = (entry.get("edit") or {}).get("relation")
 
-    def build(pool):
+    def build(pool, alias_pool):
         if not pool:
             return None
         subject = max(pool, key=len)
         return Edit(subject=subject, relation=relation, object_new=None,
-                    aliases=tuple(c for c in full if c != subject))
-    return build(full), build(narrow)
+                    aliases=tuple(c for c in alias_pool if c != subject))
+
+    if pair == "canonical":
+        # Both rules pass on the FULL candidate set as aliases, because [C-012]'s
+        # R1 restricts only the canonical pick. Changing that here would make
+        # this draw score a third rule nobody proposed.
+        full = ripple.candidates(entry)
+        narrow = ripple.candidates(_narrow(entry))
+        return build(full, full), build(narrow, full)
+
+    # The recovery pair changes the candidate set itself, so each rule carries
+    # its own aliases -- that is part of what is being separated.
+    old = _candidates_0_2_0(entry)
+    new = ripple.candidates(entry)
+    return build(old, old), build(new, new)
 
 
 def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--pair", choices=sorted(PAIRS), default="canonical",
+                    help="which two recovery rules to separate")
+    ap.add_argument("--force", action="store_true",
+                    help="redraw even though the label file already carries answers")
+    args = ap.parse_args()
+    cfg = PAIRS[args.pair]
+    seed, stem = cfg["seed"], cfg["stem"]
+
+    labels_path = HERE / f"labels.{stem}.human.txt"
+    sample_path = HERE / f"sample.{stem}.json"
+
+    # A redraw silently discards hand labelling, which is the most expensive
+    # thing in this repo. [T-019]'s file is filled in and must not be lost to a
+    # mistyped flag.
+    if labels_path.exists() and not args.force:
+        filled = sum(1 for line in labels_path.read_text(encoding="utf-8").splitlines()
+                     if line.startswith("label:") and line[6:].strip())
+        if filled:
+            print(f"{labels_path.name} already carries {filled} answer(s).")
+            print("Refusing to redraw over them. Pass --force if that is what you want.")
+            return 1
+
     data = _data()
     if data is None:
         print("no RippleEdits release found beside this checkout")
@@ -95,7 +178,7 @@ def main() -> int:
         raw = path.read_bytes()
         sha[subset] = hashlib.sha256(raw).hexdigest()
         for i, entry in enumerate(json.loads(raw)):
-            released, restricted = _rules(entry)
+            released, restricted = _rules(entry, args.pair)
             if released is None or restricted is None:
                 continue
             if released.subject == restricted.subject:
@@ -123,7 +206,7 @@ def main() -> int:
                             "restricted_verdict": b,
                         })
 
-    rng = random.Random(SEED)
+    rng = random.Random(seed)
     drawn = []
     for cell in sorted(pool):
         rows = sorted(pool[cell], key=lambda r: r["item"])
@@ -147,9 +230,14 @@ def main() -> int:
     sample = {
         "assignment": assignment,
         "adapter": "ripple",
-        "draw": "disagreement between the released and restricted recovery rules",
-        "drawn": "2026-11-24",
-        "seed": SEED,
+        "pair": args.pair,
+        "draw": cfg["draw"],
+        # The two columns are stored under fixed key names so one scorer reads
+        # every pair; these say which rule each column actually is.
+        "rule_a": cfg["a"],
+        "rule_b": cfg["b"],
+        "drawn": _today(),
+        "seed": seed,
         "per_cell": PER_CELL,
         "matcher_version": "0.2.0",
         "editscreen_commit": commit,
@@ -157,7 +245,7 @@ def main() -> int:
         "stratum_drawn": {c: sum(1 for r in drawn if r["stratum"] == c) for c in sorted(pool)},
         "input_sha256": sha,
     }
-    (HERE / "sample.ripple-pairs.json").write_text(
+    sample_path.write_text(
         json.dumps(sample, indent=1), encoding="utf-8")
 
     lines = [
@@ -199,14 +287,14 @@ def main() -> int:
         lines.append("label:")
         lines.append("note:")
         lines.append("")
-    (HERE / "labels.ripple-pairs.human.txt").write_text(
+    labels_path.write_text(
         "\n".join(lines), encoding="utf-8")
 
     print(f"{len(drawn)} items drawn from {sum(sizes.values()):,} disagreeing prompts\n")
     for cell in sorted(sizes):
         print(f"  {cell:24} {sample['stratum_drawn'].get(cell, 0):>3} of {sizes[cell]:>6,}")
-    print("\n  validation/labels.ripple-pairs.human.txt   <- fill this in")
-    print("  validation/sample.ripple-pairs.json        <- the verdicts, kept apart")
+    print(f"\n  validation/{labels_path.name}   <- fill this in")
+    print(f"  validation/{sample_path.name}        <- the verdicts, kept apart")
     return 0
 
 

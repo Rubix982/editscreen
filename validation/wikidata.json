@@ -81,6 +81,13 @@
   ],
   "label": "꼠"
  },
+ "Q109687667": {
+  "aliases": [
+   "Sofía Eugenia Alexander",
+   "Sofia E. Alexander"
+  ],
+  "label": "Sofia Alexander"
+ },
  "Q10993": {
   "aliases": [
    "Eldrick Tont Woods",
@@ -107,12 +114,32 @@
   ],
   "label": "Cassidy Hutchinson"
  },
+ "Q11384012": {
+  "aliases": [
+   "Eriko Sato",
+   "Eriko Satou"
+  ],
+  "label": "Eriko Satō"
+ },
  "Q11517684": {
   "aliases": [
    "Asashio Taro II",
    "Asashio Tarou II"
   ],
   "label": "Asashio Tarō II"
+ },
+ "Q11558458": {
+  "aliases": [
+   "Naniwa Man"
+  ],
+  "label": "Naniwaman"
+ },
+ "Q11560270": {
+  "aliases": [
+   "Tadashi Fukami",
+   "Tadashi Yamada"
+  ],
+  "label": "Dan Fukami"
  },
  "Q11571": {
   "aliases": [
@@ -188,11 +215,25 @@
   ],
   "label": "Anyar"
  },
+ "Q1269234": {
+  "aliases": [
+   "United States of Stellaland"
+  ],
+  "label": "Stellaland"
+ },
  "Q1275779": {
   "aliases": [
    "Evangeliums-Rundfunk"
   ],
   "label": "ERF Plus"
+ },
+ "Q1356": {
+  "aliases": [
+   "Paschimbanga",
+   "WB",
+   "IN-WB"
+  ],
+  "label": "West Bengal"
  },
  "Q146812": {
   "aliases": [
@@ -258,9 +299,26 @@
   ],
   "label": "Canada"
  },
+ "Q1621643": {
+  "aliases": [
+   "El Padrino",
+   "Miguel Angel Felix Gallardo"
+  ],
+  "label": "Miguel Ángel Félix Gallardo"
+ },
+ "Q1639592": {
+  "aliases": [
+   "Balconchan"
+  ],
+  "label": "Balconchán"
+ },
  "Q16397": {
   "aliases": [],
   "label": "Bruce Lee"
+ },
+ "Q16732590": {
+  "aliases": [],
+  "label": "Milana Vayntrub"
  },
  "Q16769592": {
   "aliases": [
@@ -302,6 +360,10 @@
    "Peter Thomas Scolari"
   ],
   "label": "Peter Scolari"
+ },
+ "Q17503525": {
+  "aliases": [],
+  "label": "Elizabeth Holmes"
  },
  "Q175892": {
   "aliases": [
@@ -447,11 +509,29 @@
   "aliases": [],
   "label": "Oklahoma City bombing"
  },
+ "Q2187612": {
+  "aliases": [],
+  "label": "Jelle Florizoone"
+ },
+ "Q229230": {
+  "aliases": [],
+  "label": "Evan Rachel Wood"
+ },
+ "Q23000844": {
+  "aliases": [
+   "Hovav Sekulets"
+  ],
+  "label": "Hovi Star"
+ },
  "Q230911": {
   "aliases": [
    "Janice Doreen Dickinson"
   ],
   "label": "Janice Dickinson"
+ },
+ "Q233748": {
+  "aliases": [],
+  "label": "Akshay Kumar"
  },
  "Q235349": {
   "aliases": [
@@ -472,6 +552,10 @@
  "Q23785246": {
   "aliases": [],
   "label": "Imrazôr"
+ },
+ "Q239069": {
+  "aliases": [],
+  "label": "Jean Smart"
  },
  "Q23936430": {
   "aliases": [
@@ -600,6 +684,42 @@
   ],
   "label": "Collège catholique Franco-Ouest"
  },
+ "Q302": {
+  "aliases": [
+   "Yeshua ben-Yosef",
+   "Jesus of Nazareth",
+   "God the Son",
+   "Yeshua",
+   "Lord of Lords",
+   "Son of Man",
+   "Jesus",
+   "The Messiah",
+   "Christ",
+   "Son of God",
+   "Yahshua",
+   "Saviour of the world",
+   "Yehoshua",
+   "Jesus Christ of Nazareth",
+   "The Saviour",
+   "Christ Jesus",
+   "King of Kings",
+   "Emmanuel",
+   "Son of the lamb",
+   "Jesus the Christ",
+   "Jesus the Messiah"
+  ],
+  "label": "Jesus Christ"
+ },
+ "Q30323656": {
+  "aliases": [
+   "Dominick Vincent Reyes"
+  ],
+  "label": "Dominick Reyes"
+ },
+ "Q3051547": {
+  "aliases": [],
+  "label": "Elmar Mock"
+ },
  "Q3102997": {
   "aliases": [],
   "label": "Georges Lacour-Gayet"
@@ -609,6 +729,10 @@
    "Ferdinand I"
   ],
   "label": "Ferdinand I of the Two Sicilies"
+ },
+ "Q3175336": {
+  "aliases": [],
+  "label": "Jean de Carrouges"
  },
  "Q3308499": {
   "aliases": [
@@ -681,6 +805,13 @@
   ],
   "label": "Denilson Gabionetta"
  },
+ "Q37376260": {
+  "aliases": [
+   "Matthias Baumgartner",
+   "Matthias R. Baumgartner"
+  ],
+  "label": "Matthias R Baumgartner"
+ },
  "Q38119": {
   "aliases": [],
   "label": "Daniel Radcliffe"
@@ -698,6 +829,12 @@
    "Smokey Mike"
   ],
   "label": "Michael J. Knowles"
+ },
+ "Q4027579": {
+  "aliases": [
+   "Benjamin Leroy Holt"
+  ],
+  "label": "Benjamin Holt"
  },
  "Q4045981": {
   "aliases": [
@@ -741,6 +878,12 @@
  "Q4155359": {
   "aliases": [],
   "label": "Dakhovskaya"
+ },
+ "Q4162847": {
+  "aliases": [
+   "Dmitriyevsky, Republic of Adygea"
+  ],
+  "label": "Dmitriyevsky"
  },
  "Q42": {
   "aliases": [],
@@ -814,6 +957,10 @@
   ],
   "label": "Corso Family Charitable Foundation"
  },
+ "Q454836": {
+  "aliases": [],
+  "label": "Mary Oliver"
+ },
  "Q45513661": {
   "aliases": [
    "Xiuzhi"
@@ -828,6 +975,12 @@
   ],
   "label": "Bob Ross"
  },
+ "Q45588536": {
+  "aliases": [
+   "Cunyi"
+  ],
+  "label": "Huang Yangmeng"
+ },
  "Q456125": {
   "aliases": [
    "Alison Moira Clarkson",
@@ -840,6 +993,12 @@
    "Zhenqi"
   ],
   "label": "Xu Suizhong"
+ },
+ "Q4571714": {
+  "aliases": [
+   "Lise Solveig Wiik"
+  ],
+  "label": "Lise Wiik"
  },
  "Q461343": {
   "aliases": [
@@ -961,6 +1120,10 @@
   "aliases": [],
   "label": "Fujiwara no Shimeko"
  },
+ "Q5539328": {
+  "aliases": [],
+  "label": "George Floyd"
+ },
  "Q5556756": {
   "aliases": [
    "Ghislaine Noelle Marion Maxwell"
@@ -979,6 +1142,13 @@
    "1872 US presidential election in Michigan"
   ],
   "label": "1872 United States presidential election in Michigan"
+ },
+ "Q5571407": {
+  "aliases": [
+   "Gloria Lund Main",
+   "Gloria Lund"
+  ],
+  "label": "Gloria L. Main"
  },
  "Q558359": {
   "aliases": [
@@ -1050,6 +1220,12 @@
   "aliases": [],
   "label": "Fundão"
  },
+ "Q59705182": {
+  "aliases": [
+   "Malgorzata Marciniak"
+  ],
+  "label": "Małgorzata Marciniak"
+ },
  "Q61140533": {
   "aliases": [],
   "label": "Ursula von Baden"
@@ -1063,6 +1239,18 @@
  "Q6163013": {
   "aliases": [],
   "label": "Jason MacIsaac"
+ },
+ "Q62123778": {
+  "aliases": [
+   "Bernhard Speth"
+  ],
+  "label": "Bernhard M Speth"
+ },
+ "Q63042728": {
+  "aliases": [
+   "Alexander Cheung"
+  ],
+  "label": "Alexander S Cheung"
  },
  "Q65029113": {
   "aliases": [
@@ -1078,6 +1266,12 @@
    "Lily Yam Kwan Pui-ying"
   ],
   "label": "Lily Yam"
+ },
+ "Q6584087": {
+  "aliases": [
+   "Richard Guy Ross Barlow"
+  ],
+  "label": "Richard Barlow"
  },
  "Q6738903": {
   "aliases": [
@@ -1121,6 +1315,29 @@
    "Nimruzîr"
   ],
   "label": "Elendil"
+ },
+ "Q720": {
+  "aliases": [
+   "Chinggis Khan",
+   "Tiemuzhen",
+   "Temujin",
+   "Chengjisihan",
+   "Jenghiz",
+   "Emperor Taizu",
+   "Chingiz",
+   "Chingiz Khan",
+   "Jenghis Khan",
+   "Borjigin Temüjin",
+   "Jenghis",
+   "Temuchin",
+   "Yuan Taizu",
+   "Tai Zu",
+   "Genghis",
+   "Chengiz Khan",
+   "Chingiz Khaan",
+   "Jenghiz Khan"
+  ],
+  "label": "Genghis Khan"
  },
  "Q75256980": {
   "aliases": [
@@ -1364,6 +1581,12 @@
   ],
   "label": "Robert O Dillman"
  },
+ "Q91473789": {
+  "aliases": [
+   "Anand Pandey"
+  ],
+  "label": "Anand K Pandey"
+ },
  "Q91557758": {
   "aliases": [
    "Subrata Pore"
@@ -1414,5 +1637,16 @@
    "Metehan"
   ],
   "label": "Lucky Kid"
+ },
+ "Q97356590": {
+  "aliases": [
+   "Manuel \"Manny\" Franco",
+   "Manny Franco"
+  ],
+  "label": "Manuel Franco"
+ },
+ "Q99591407": {
+  "aliases": [],
+  "label": "Inoussa Kaboré"
  }
 }
