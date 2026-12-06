@@ -67,6 +67,19 @@ PAIRS = {
         "a": "recovery_0_2_0",
         "b": "recovery_0_3_0",
     },
+    # [C-013]. Same restriction as `canonical`, but `ripple.candidates` is now
+    # the TRIMMED 0.3.0 reader, so both sides of this comparison have the clause
+    # gone and the only difference left is the canonical pick. [T-019]'s draw
+    # cannot answer this: it was taken when candidates were untrimmed, so it
+    # measured restriction and trimming together and could not tell whether the
+    # two fix the same items twice.
+    "restricted": {
+        "seed": 20261206,
+        "stem": "ripple-restricted",
+        "draw": "disagreement between longest-wins and a restricted canonical pick, both trimmed",
+        "a": "trimmed_longest_wins",
+        "b": "trimmed_restricted_pick",
+    },
 }
 
 sys.path.insert(0, str(ROOT / "src"))
@@ -125,7 +138,7 @@ def _rules(entry: dict, pair: str):
         return Edit(subject=subject, relation=relation, object_new=None,
                     aliases=tuple(c for c in alias_pool if c != subject))
 
-    if pair == "canonical":
+    if pair in ("canonical", "restricted"):
         # Both rules pass on the FULL candidate set as aliases, because [C-012]'s
         # R1 restricts only the canonical pick. Changing that here would make
         # this draw score a third rule nobody proposed.

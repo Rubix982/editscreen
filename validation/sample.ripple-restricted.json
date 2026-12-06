@@ -1,0 +1,351 @@
+{
+ "assignment": {
+  "001": {
+   "stratum": "popular/STRICT->ALIAS",
+   "item": "popular:136:Subject_Aliasing:1:0",
+   "cluster": "popular:136",
+   "qid": "Q6217384",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "002": {
+   "stratum": "popular/ALIAS->CLEAN",
+   "item": "popular:271:Subject_Aliasing:0:0",
+   "cluster": "popular:271",
+   "qid": "Q208694",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "CLEAN"
+  },
+  "003": {
+   "stratum": "popular/ALIAS->STRICT",
+   "item": "popular:363:Relation_Specificity:8:0",
+   "cluster": "popular:363",
+   "qid": "Q40912",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "004": {
+   "stratum": "popular/STRICT->ALIAS",
+   "item": "popular:395:Subject_Aliasing:1:0",
+   "cluster": "popular:395",
+   "qid": "Q298364",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "005": {
+   "stratum": "popular/ALIAS->STRICT",
+   "item": "popular:409:Relation_Specificity:1:0",
+   "cluster": "popular:409",
+   "qid": "Q36159",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "006": {
+   "stratum": "popular/ALIAS->STRICT",
+   "item": "popular:444:Logical_Generalization:1:0",
+   "cluster": "popular:444",
+   "qid": "Q111653359",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "007": {
+   "stratum": "popular/STRICT->ALIAS",
+   "item": "popular:458:Subject_Aliasing:0:0",
+   "cluster": "popular:458",
+   "qid": "Q503706",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "008": {
+   "stratum": "popular/STRICT->ALIAS",
+   "item": "popular:561:Subject_Aliasing:0:0",
+   "cluster": "popular:561",
+   "qid": "Q23365",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "009": {
+   "stratum": "popular/ALIAS->STRICT",
+   "item": "popular:60:Relation_Specificity:4:0",
+   "cluster": "popular:60",
+   "qid": "Q16732230",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "010": {
+   "stratum": "popular/STRICT->ALIAS",
+   "item": "popular:644:Subject_Aliasing:1:0",
+   "cluster": "popular:644",
+   "qid": "Q44696",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "011": {
+   "stratum": "popular/ALIAS->STRICT",
+   "item": "popular:761:Relation_Specificity:1:0",
+   "cluster": "popular:761",
+   "qid": "Q10633",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "012": {
+   "stratum": "popular/ALIAS->STRICT",
+   "item": "popular:865:Logical_Generalization:2:0",
+   "cluster": "popular:865",
+   "qid": "Q9616",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "013": {
+   "stratum": "popular/STRICT->ALIAS",
+   "item": "popular:865:Subject_Aliasing:0:0",
+   "cluster": "popular:865",
+   "qid": "Q9616",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "014": {
+   "stratum": "random/ALIAS->STRICT",
+   "item": "random:1142:Logical_Generalization:3:0",
+   "cluster": "random:1142",
+   "qid": "Q61466491",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "015": {
+   "stratum": "random/STRICT->ALIAS",
+   "item": "random:149:Subject_Aliasing:1:0",
+   "cluster": "random:149",
+   "qid": "Q25490380",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "016": {
+   "stratum": "random/STRICT->ALIAS",
+   "item": "random:1623:Subject_Aliasing:0:0",
+   "cluster": "random:1623",
+   "qid": "Q27031728",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "017": {
+   "stratum": "random/ALIAS->STRICT",
+   "item": "random:1880:Relation_Specificity:0:0",
+   "cluster": "random:1880",
+   "qid": "Q3326255",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "018": {
+   "stratum": "random/STRICT->ALIAS",
+   "item": "random:1:Subject_Aliasing:0:0",
+   "cluster": "random:1",
+   "qid": "Q1540254",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "019": {
+   "stratum": "random/STRICT->ALIAS",
+   "item": "random:459:Subject_Aliasing:0:0",
+   "cluster": "random:459",
+   "qid": "Q96211284",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "020": {
+   "stratum": "random/STRICT->ALIAS",
+   "item": "random:485:Subject_Aliasing:0:0",
+   "cluster": "random:485",
+   "qid": "Q89990077",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "021": {
+   "stratum": "random/ALIAS->STRICT",
+   "item": "random:499:Relation_Specificity:3:0",
+   "cluster": "random:499",
+   "qid": "Q5571489",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "022": {
+   "stratum": "random/ALIAS->STRICT",
+   "item": "random:604:Compositionality_I:1:0",
+   "cluster": "random:604",
+   "qid": "Q52899",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "023": {
+   "stratum": "random/STRICT->ALIAS",
+   "item": "random:792:Subject_Aliasing:0:0",
+   "cluster": "random:792",
+   "qid": "Q19018714",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "024": {
+   "stratum": "random/ALIAS->STRICT",
+   "item": "random:965:Logical_Generalization:2:0",
+   "cluster": "random:965",
+   "qid": "Q26515777",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "025": {
+   "stratum": "random/ALIAS->STRICT",
+   "item": "random:9:Compositionality_I:0:0",
+   "cluster": "random:9",
+   "qid": "Q63529875",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "026": {
+   "stratum": "recent/STRICT->ALIAS",
+   "item": "recent:1000:Subject_Aliasing:0:0",
+   "cluster": "recent:1000",
+   "qid": "Q464334",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "027": {
+   "stratum": "recent/STRICT->ALIAS",
+   "item": "recent:1010:Subject_Aliasing:0:0",
+   "cluster": "recent:1010",
+   "qid": "Q23000844",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "028": {
+   "stratum": "recent/ALIAS->STRICT",
+   "item": "recent:1165:Relation_Specificity:9:0",
+   "cluster": "recent:1165",
+   "qid": "Q3756904",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "029": {
+   "stratum": "recent/ALIAS->STRICT",
+   "item": "recent:1280:Subject_Aliasing:1:0",
+   "cluster": "recent:1280",
+   "qid": "Q7737500",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "030": {
+   "stratum": "recent/STRICT->ALIAS",
+   "item": "recent:1418:Subject_Aliasing:0:0",
+   "cluster": "recent:1418",
+   "qid": "Q87015",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "031": {
+   "stratum": "recent/STRICT->ALIAS",
+   "item": "recent:1487:Subject_Aliasing:0:0",
+   "cluster": "recent:1487",
+   "qid": "Q958840",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "032": {
+   "stratum": "recent/ALIAS->STRICT",
+   "item": "recent:157:Relation_Specificity:3:0",
+   "cluster": "recent:157",
+   "qid": "Q3510864",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "033": {
+   "stratum": "recent/STRICT->ALIAS",
+   "item": "recent:1633:Subject_Aliasing:1:0",
+   "cluster": "recent:1633",
+   "qid": "Q16",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "034": {
+   "stratum": "recent/ALIAS->STRICT",
+   "item": "recent:1879:Relation_Specificity:4:0",
+   "cluster": "recent:1879",
+   "qid": "Q15710470",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "035": {
+   "stratum": "recent/ALIAS->STRICT",
+   "item": "recent:1919:Logical_Generalization:0:0",
+   "cluster": "recent:1919",
+   "qid": "Q211872",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "036": {
+   "stratum": "recent/STRICT->ALIAS",
+   "item": "recent:754:Subject_Aliasing:0:0",
+   "cluster": "recent:754",
+   "qid": "Q4451565",
+   "released_verdict": "STRICT",
+   "restricted_verdict": "ALIAS"
+  },
+  "037": {
+   "stratum": "recent/ALIAS->STRICT",
+   "item": "recent:820:Logical_Generalization:1:0",
+   "cluster": "recent:820",
+   "qid": "Q5588310",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "STRICT"
+  },
+  "038": {
+   "stratum": "recent/ALIAS->CLEAN",
+   "item": "recent:835:Subject_Aliasing:2:0",
+   "cluster": "recent:835",
+   "qid": "Q558359",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "CLEAN"
+  },
+  "039": {
+   "stratum": "recent/ALIAS->CLEAN",
+   "item": "recent:835:Subject_Aliasing:3:0",
+   "cluster": "recent:835",
+   "qid": "Q558359",
+   "released_verdict": "ALIAS",
+   "restricted_verdict": "CLEAN"
+  }
+ },
+ "adapter": "ripple",
+ "pair": "restricted",
+ "draw": "disagreement between longest-wins and a restricted canonical pick, both trimmed",
+ "rule_a": "trimmed_longest_wins",
+ "rule_b": "trimmed_restricted_pick",
+ "drawn": "2026-12-06",
+ "seed": 20261206,
+ "per_cell": 6,
+ "matcher_version": "0.2.0",
+ "editscreen_commit": "27d831ce51cdbe6ca968de57833e143782f410d4",
+ "stratum_sizes": {
+  "recent/STRICT->ALIAS": 73,
+  "recent/ALIAS->STRICT": 605,
+  "recent/ALIAS->CLEAN": 2,
+  "random/ALIAS->STRICT": 2635,
+  "random/STRICT->ALIAS": 288,
+  "popular/ALIAS->STRICT": 1588,
+  "popular/STRICT->ALIAS": 167,
+  "popular/ALIAS->CLEAN": 1
+ },
+ "stratum_drawn": {
+  "popular/ALIAS->CLEAN": 1,
+  "popular/ALIAS->STRICT": 6,
+  "popular/STRICT->ALIAS": 6,
+  "random/ALIAS->STRICT": 6,
+  "random/STRICT->ALIAS": 6,
+  "recent/ALIAS->CLEAN": 2,
+  "recent/ALIAS->STRICT": 6,
+  "recent/STRICT->ALIAS": 6
+ },
+ "input_sha256": {
+  "recent": "bc71807ea72280e2587bd1974fc79ae7e23aa24b1d5887bcdced40d448910547",
+  "random": "f99e625e6b00225498d4843f4e3a688b391cdd98e6f9ee85608f72a1e28c2d40",
+  "popular": "fe668f11871d3e1df8039be89124d5d39a443db0e9d1ded623d190f9e6a3296e"
+ }
+}

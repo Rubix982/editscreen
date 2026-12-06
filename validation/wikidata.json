@@ -44,6 +44,23 @@
   ],
   "label": "Alida Ortiz Sotomayor"
  },
+ "Q10633": {
+  "aliases": [
+   "The Queen Mother",
+   "Lady Elizabeth Bowes-Lyon",
+   "The Queen Mum",
+   "Queen Elizabeth",
+   "Lady Elizabeth Angela Marguerite Bowes-Lyon",
+   "Elizabeth, Queen Consort of the British Empire",
+   "Queen-Empress Elizabeth",
+   "Elizabeth, Duchess of York",
+   "Elizabeth Angela Marguerite, Duchess of York",
+   "Hon. Elizabeth Bowes-Lyon",
+   "Hon. Elizabeth Angela Marguerite Bowes-Lyon",
+   "Queen Elizabeth Angela Marguerite"
+  ],
+  "label": "Queen Elizabeth the Queen Mother"
+ },
  "Q106491198": {
   "aliases": [
    "Nakere"
@@ -103,6 +120,13 @@
    "El Divo de la Cumbia Peruana"
   ],
   "label": "Bryan Arámbulo"
+ },
+ "Q111653359": {
+  "aliases": [
+   "John C. Depp, II v. Amber Laura Heard",
+   "CL-2019-2911"
+  ],
+  "label": "Depp v. Heard"
  },
  "Q112550646": {
   "aliases": [],
@@ -265,6 +289,12 @@
   ],
   "label": "Princess Margaret, Countess of Snowdon"
  },
+ "Q1540254": {
+  "aliases": [
+   "Gorsedd of Brittany"
+  ],
+  "label": "Goursez Vreizh"
+ },
  "Q1553268": {
   "aliases": [
    "Guerreros Futbol Club"
@@ -276,6 +306,13 @@
    "idw"
   ],
   "label": "Informationsdienst Wissenschaft"
+ },
+ "Q15710470": {
+  "aliases": [
+   "Big Mac",
+   "Big MacIntosh"
+  ],
+  "label": "Big McIntosh"
  },
  "Q15869": {
   "aliases": [
@@ -315,6 +352,12 @@
  "Q16397": {
   "aliases": [],
   "label": "Bruce Lee"
+ },
+ "Q16732230": {
+  "aliases": [
+   "David Lawrence McCary"
+  ],
+  "label": "Dave McCary"
  },
  "Q16732590": {
   "aliases": [],
@@ -421,6 +464,12 @@
   ],
   "label": "Marisa Chiazzese"
  },
+ "Q19018714": {
+  "aliases": [
+   "Northern Europe paintings, room B"
+  ],
+  "label": "Room 860"
+ },
  "Q192245": {
   "aliases": [
    "Susan Brownell Anthony"
@@ -479,6 +528,12 @@
   "aliases": [],
   "label": "Mäğsüm Säläxef"
  },
+ "Q211872": {
+  "aliases": [
+   "Dominion Hockey Challenge Cup"
+  ],
+  "label": "Stanley Cup"
+ },
  "Q2128576": {
   "aliases": [],
   "label": "Rait Maruste"
@@ -528,6 +583,10 @@
    "Janice Doreen Dickinson"
   ],
   "label": "Janice Dickinson"
+ },
+ "Q23365": {
+  "aliases": [],
+  "label": "Jeremy Renner"
  },
  "Q233748": {
   "aliases": [],
@@ -601,6 +660,13 @@
   ],
   "label": "Kabuai Island"
  },
+ "Q25490380": {
+  "aliases": [
+   "Naomi Aviv",
+   "Naomi Aviv Milo"
+  ],
+  "label": "Neomi Aviv"
+ },
  "Q264730": {
   "aliases": [
    "Gloria Laura Morgan Vanderbilt",
@@ -611,12 +677,25 @@
   ],
   "label": "Gloria Vanderbilt"
  },
+ "Q26515777": {
+  "aliases": [
+   "Ram Inn",
+   "The Ram Inn, Lewes"
+  ],
+  "label": "The Ram Inn"
+ },
  "Q26748408": {
   "aliases": [
    "Tampojungtenggina",
    "Desa Tampojungtenggina"
   ],
   "label": "Tampojung Tenggina"
+ },
+ "Q27031728": {
+  "aliases": [
+   "Mikael Persson"
+  ],
+  "label": "Mike Perry"
  },
  "Q2721485": {
   "aliases": [
@@ -675,6 +754,15 @@
    "Hermione Ferdinanda Gingold"
   ],
   "label": "Hermione Gingold"
+ },
+ "Q298364": {
+  "aliases": [
+   "Jeff Dahmer",
+   "Jeffrey Lionel Dahmer",
+   "Milwaukee Cannibal",
+   "Milwaukee Monster"
+  ],
+  "label": "Jeffrey Dahmer"
  },
  "Q2983714": {
   "aliases": [
@@ -742,6 +830,12 @@
    "Michael Savage"
   ],
   "label": "Mike Savage"
+ },
+ "Q3326255": {
+  "aliases": [
+   "Berthe Hostettler"
+  ],
+  "label": "Mousse Boulanger"
  },
  "Q346939": {
   "aliases": [
@@ -812,6 +906,13 @@
   ],
   "label": "Matthias R Baumgartner"
  },
+ "Q3756904": {
+  "aliases": [
+   "Pete Thomas Cenarrusa",
+   "Pete Cenarrusa (Cenarruzabeitia) Gardoqui"
+  ],
+  "label": "Pete T. Cenarrusa"
+ },
  "Q38119": {
   "aliases": [],
   "label": "Daniel Radcliffe"
@@ -862,6 +963,15 @@
    "The Original Night Stalker"
   ],
   "label": "Joseph James Dengelo"
+ },
+ "Q40912": {
+  "aliases": [
+   "Francis Albert Sinatra",
+   "Old Blue Eyes",
+   "Sinatra",
+   "Ol' Blue Eyes"
+  ],
+  "label": "Frank Sinatra"
  },
  "Q41076": {
   "aliases": [],
@@ -944,6 +1054,19 @@
   "aliases": [],
   "label": "Lesley Manville"
  },
+ "Q4451565": {
+  "aliases": [
+   "Pavel Sergeyevich Taranov"
+  ],
+  "label": "Pavel Taranov"
+ },
+ "Q44696": {
+  "aliases": [
+   "anthem of the United States of America",
+   "SSB"
+  ],
+  "label": "The Star-Spangled Banner"
+ },
  "Q449030": {
   "aliases": [
    "Harold David",
@@ -1005,6 +1128,13 @@
    "Laura Marie Kaeppeler"
   ],
   "label": "Laura Kaeppeler"
+ },
+ "Q464334": {
+  "aliases": [
+   "Raúl Maravilla González",
+   "Raul Maravilla Gonzalez"
+  ],
+  "label": "Raul M. Gonzalez"
  },
  "Q47236246": {
   "aliases": [
@@ -1075,6 +1205,12 @@
   ],
   "label": "Buz Kohan"
  },
+ "Q503706": {
+  "aliases": [
+   "Christopher Michael Pratt"
+  ],
+  "label": "Chris Pratt"
+ },
  "Q5284": {
   "aliases": [
    "William H. Gates III",
@@ -1085,6 +1221,12 @@
    "William \"Bill\" Henry Gates"
   ],
   "label": "Bill Gates"
+ },
+ "Q52899": {
+  "aliases": [
+   "Ul-Vozh"
+  ],
+  "label": "Ulvozh"
  },
  "Q53109": {
   "aliases": [
@@ -1150,6 +1292,12 @@
   ],
   "label": "Gloria L. Main"
  },
+ "Q5571489": {
+  "aliases": [
+   "Terry Tyree Glenn"
+  ],
+  "label": "Terry Glenn"
+ },
  "Q558359": {
   "aliases": [
    "Zayn al-Dīn",
@@ -1158,6 +1306,12 @@
    "al-Malik al-Adil Zayn-ad-Din Kitbugha Ben Abd-Allah al-Mansuri al-Turki al-Mughli"
   ],
   "label": "Al-Adil Kitbugha"
+ },
+ "Q5588310": {
+  "aliases": [
+   "Goulds Road, Newfoundland and Labrador"
+  ],
+  "label": "Goulds Road"
  },
  "Q56550932": {
   "aliases": [
@@ -1236,6 +1390,12 @@
   ],
   "label": "Battista Agnese"
  },
+ "Q61466491": {
+  "aliases": [
+   "Střední škola oděvního designu Kateřinky - Liberec, s.r.o."
+  ],
+  "label": "SŠ oděvního designu Kateřinky-Liberec"
+ },
  "Q6163013": {
   "aliases": [],
   "label": "Jason MacIsaac"
@@ -1246,11 +1406,25 @@
   ],
   "label": "Bernhard M Speth"
  },
+ "Q6217384": {
+  "aliases": [
+   "Goldfinger",
+   "John Edward Palmer"
+  ],
+  "label": "John Palmer"
+ },
  "Q63042728": {
   "aliases": [
    "Alexander Cheung"
   ],
   "label": "Alexander S Cheung"
+ },
+ "Q63529875": {
+  "aliases": [
+   "Suttor Parish",
+   "Parish of Suttor"
+  ],
+  "label": "Suttor"
  },
  "Q65029113": {
   "aliases": [
@@ -1459,6 +1633,15 @@
   ],
   "label": "Philip Henry Morgan Bryant"
  },
+ "Q7737500": {
+  "aliases": [
+   "Grand Theatre, Kingston",
+   "Kingston Grand Theatre",
+   "Grand Opera House",
+   "The Grand Theatre"
+  ],
+  "label": "Grand Theatre"
+ },
  "Q7781503": {
   "aliases": [
    "Theodor Vonkurnatowski",
@@ -1555,11 +1738,24 @@
   ],
   "label": "Joseph Stalin"
  },
+ "Q87015": {
+  "aliases": [
+   "Aleksandr Valterovich Litvinenko",
+   "Alexander Valterovich Litvinenko"
+  ],
+  "label": "Alexander Litvinenko"
+ },
  "Q87116671": {
   "aliases": [
    "Elsa Shapiro"
   ],
   "label": "Elsa G Shapiro"
+ },
+ "Q89990077": {
+  "aliases": [
+   "Maulana Rahmatullah Qasmi"
+  ],
+  "label": "Rahmatullah Mir Qasmi"
  },
  "Q90": {
   "aliases": [
@@ -1593,11 +1789,34 @@
   ],
   "label": "Subrata K Pore"
  },
+ "Q958840": {
+  "aliases": [
+   "John Anthony Curry"
+  ],
+  "label": "John Curry"
+ },
  "Q96001480": {
   "aliases": [
    "Carolyn Stickney"
   ],
   "label": "Carolyn A Stickney"
+ },
+ "Q9616": {
+  "aliases": [
+   "Chelsea Football Club",
+   "Chelsea FC",
+   "Chelsea",
+   "The Blues",
+   "The Pensioners",
+   "CFC"
+  ],
+  "label": "Chelsea F.C."
+ },
+ "Q96211284": {
+  "aliases": [
+   "Millennium Sports Center"
+  ],
+  "label": "Hot Sports Arena"
  },
  "Q96748596": {
   "aliases": [

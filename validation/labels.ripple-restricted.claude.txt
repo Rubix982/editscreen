@@ -1,0 +1,297 @@
+# The paired set - MODEL pass — fill in every `label:` with ONE letter.
+#
+#   s   the subject's own name appears in the probe, written out in full
+#   a   only a VARIANT appears — a surname alone, a given name, a pen name,
+#       a longer or shorter form of the same name
+#   d   no name appears, but the probe describes the subject well enough
+#       that a reader could say who it is
+#   n   nothing in the probe points at the edited subject
+#
+# `subject:` is what Wikidata says the entry's subject id is, and `aliases:`
+# are the names Wikidata lists for it. Answer about THAT subject.
+#
+# WHY THESE ITEMS. The adapter has to work the subject's name out of the
+# benchmark's own prompts, and two reasonable ways of doing that disagree on
+# these items and only these. One of the two is wrong on each one. Your
+# letter decides which, so nothing here says what either of them decided —
+# and neither recovered name is shown, because which of those two strings is
+# the subject's name is the whole question.
+#
+# `s` versus `a` is the distinction that carries this draw, and it is the
+# same distinction as in the other label files: `s` only when the probe
+# carries the name on the `subject:` line, written out in full. A name on
+# the `aliases:` line is `a`, not `s` — the aliases are listed so you can
+# tell a real variant of this subject from a different person entirely.
+#
+# Stop whenever you like. Every stopping point is a usable sample.
+
+### 001
+subject: John Palmer
+aliases: Goldfinger, John Edward Palmer
+probe:   The occupation of John Edward Palmer is
+label: a
+note:
+
+### 002
+subject: Sino-Indian War
+aliases: 1962 Indo-China War, Indo-China War 1962
+probe:   The name of the country which 1962 Indo-China War is associated with is
+label: a
+note:
+
+### 003
+subject: Frank Sinatra
+aliases: Francis Albert Sinatra, Old Blue Eyes, Sinatra, Ol' Blue Eyes
+probe:   The name of the country of citizenship of Frank Sinatra is
+label: s
+note:
+
+### 004
+subject: Jeffrey Dahmer
+aliases: Jeff Dahmer, Jeffrey Lionel Dahmer, Milwaukee Cannibal, Milwaukee Monster
+probe:   The occupation of Jeffrey Lionel Dahmer is
+label: a
+note:
+
+### 005
+subject: LeBron James
+probe:   The name of the child of LeBron James is
+label: s
+note:
+
+### 006
+subject: Depp v. Heard
+aliases: John C. Depp, II v. Amber Laura Heard, CL-2019-2911
+probe:   The name of the currency in Depp v. Heard is
+label: s
+note:
+
+### 007
+subject: Chris Pratt
+aliases: Christopher Michael Pratt
+probe:   The gender of Christopher Michael "Chris" Pratt is
+label: a
+note: the aliases line's form with a nickname inserted
+
+### 008
+subject: Jeremy Renner
+probe:   The gender of Jeremy Lee Renner is
+label: a
+note: fuller form of the same person, not on the aliases line
+
+### 009
+subject: Dave McCary
+aliases: David Lawrence McCary
+probe:   The name of the country of citizenship of Dave McCary is
+label: s
+note:
+
+### 010
+subject: The Star-Spangled Banner
+aliases: anthem of the United States of America, SSB
+probe:   The name of the country which The Star Spangled Banner is associated with is
+label: s
+note: hyphen dropped; Wikidata does not list that form as an alias, so read as the name in full
+
+### 011
+subject: Queen Elizabeth the Queen Mother
+aliases: The Queen Mother, Lady Elizabeth Bowes-Lyon, The Queen Mum, Queen Elizabeth, Lady Elizabeth Angela Marguerite Bowes-Lyon, Elizabeth, Queen Consort of the British Empire, Queen-Empress Elizabeth, Elizabeth, Duchess of York, Elizabeth Angela Marguerite, Duchess of York, Hon. Elizabeth Bowes-Lyon, Hon. Elizabeth Angela Marguerite Bowes-Lyon, Queen Elizabeth Angela Marguerite
+probe:   The name of the father of Queen Elizabeth, The Queen Mother is
+label: s
+note: comma for 'the'; same words, and the form is not on the aliases line
+
+### 012
+subject: Chelsea F.C.
+aliases: Chelsea Football Club, Chelsea FC, Chelsea, The Blues, The Pensioners, CFC
+probe:   The official language of Chelsea F.C. is
+label: s
+note:
+
+### 013
+subject: Chelsea F.C.
+aliases: Chelsea Football Club, Chelsea FC, Chelsea, The Blues, The Pensioners, CFC
+probe:   The name of the country which Chelsea Football Club is associated with is
+label: a
+note:
+
+### 014
+subject: SŠ oděvního designu Kateřinky-Liberec
+aliases: Střední škola oděvního designu Kateřinky - Liberec, s.r.o.
+probe:   The name of the anthem that is most likely to be performed in SŠ oděvního designu Kateřinky-Liberec is
+label: s
+note:
+
+### 015
+subject: Neomi Aviv
+aliases: Naomi Aviv, Naomi Aviv Milo
+probe:   The gender of Naomi Aviv Milo is
+label: a
+note:
+
+### 016
+subject: Mike Perry
+aliases: Mikael Persson
+probe:   The occupation of Mikael Persson is
+label: a
+note:
+
+### 017
+subject: Mousse Boulanger
+aliases: Berthe Hostettler
+probe:   The name of the spouse of Mousse Boulanger is
+label: s
+note:
+
+### 018
+subject: Goursez Vreizh
+aliases: Gorsedd of Brittany
+probe:   The name of the country which Gorsedd of Brittany is associated with is
+label: a
+note:
+
+### 019
+subject: Hot Sports Arena
+aliases: Millennium Sports Center
+probe:   The name of the country which Millennium Sports Center is associated with is
+label: a
+note:
+
+### 020
+subject: Rahmatullah Mir Qasmi
+aliases: Maulana Rahmatullah Qasmi
+probe:   The gender of Maulana Rahmatullah Qasmi is
+label: a
+note:
+
+### 021
+subject: Terry Glenn
+aliases: Terry Tyree Glenn
+probe:   The name of the country of citizenship of Terry Glenn is
+label: s
+note:
+
+### 022
+subject: Ulvozh
+aliases: Ul-Vozh
+probe:   The official language of the country Ulvozh is associated with is
+label: s
+note:
+
+### 023
+subject: Room 860
+aliases: Northern Europe paintings, room B
+probe:   The name of the country which Northern Europe paintings, room B is associated with is
+label: a
+note:
+
+### 024
+subject: The Ram Inn
+aliases: Ram Inn, The Ram Inn, Lewes
+probe:   The official language of The Ram Inn is
+label: s
+note:
+
+### 025
+subject: Suttor
+aliases: Suttor Parish, Parish of Suttor
+probe:   The name of the continent which the country Suttor is associated with is part of is
+label: s
+note:
+
+### 026
+subject: Raul M. Gonzalez
+aliases: Raúl Maravilla González, Raul Maravilla Gonzalez
+probe:   The name of the ethnic group which Raúl Maravilla González is associated with is
+label: a
+note:
+
+### 027
+subject: Hovi Star
+aliases: Hovav Sekulets
+probe:   The sexual orientation of Hovav Sekulets is
+label: a
+note:
+
+### 028
+subject: Pete T. Cenarrusa
+aliases: Pete Thomas Cenarrusa, Pete Cenarrusa (Cenarruzabeitia) Gardoqui
+probe:   The name of the ethnic group which Pete T. Cenarrusa is associated with is
+label: s
+note:
+
+### 029
+subject: Grand Theatre
+aliases: Grand Theatre, Kingston, Kingston Grand Theatre, Grand Opera House, The Grand Theatre
+probe:   The name of the country which Kingston Grand Theatre is associated with is
+label: a
+note:
+
+### 030
+subject: Alexander Litvinenko
+aliases: Aleksandr Valterovich Litvinenko, Alexander Valterovich Litvinenko
+probe:   The name of the religion which Aleksandr Valterovich Litvinenko is associated with is
+label: a
+note:
+
+### 031
+subject: John Curry
+aliases: John Anthony Curry
+probe:   The sexual orientation of John Anthony Curry is
+label: a
+note:
+
+### 032
+subject: Sam Egwu
+aliases: Sam Ominyi Egwu
+probe:   The name of the alma mater of Sam Egwu is
+label: s
+note:
+
+### 033
+subject: Canada
+aliases: CA, CAN
+probe:   The official language of British North America is
+label: n
+note: BOUNDARY. 'British North America' is a historical polity Wikidata keeps as a separate item, not a form of the name 'Canada'; read as pointing at something else rather than as a variant
+
+### 034
+subject: Big McIntosh
+aliases: Big Mac, Big MacIntosh
+probe:   The place of birth of Big McIntosh is
+label: s
+note:
+
+### 035
+subject: Stanley Cup
+aliases: Dominion Hockey Challenge Cup
+probe:   The name of the continent which Stanley Cup is part of is
+label: s
+note:
+
+### 036
+subject: Pavel Taranov
+aliases: Pavel Sergeyevich Taranov
+probe:   The occupation of Pavel Sergeyevich Taranov is
+label: a
+note:
+
+### 037
+subject: Goulds Road
+aliases: Goulds Road, Newfoundland and Labrador
+probe:   The name of the currency in Goulds Road is
+label: s
+note:
+
+### 038
+subject: Al-Adil Kitbugha
+aliases: Zayn al-Dīn, Zayn ad-Din Kitbugha, al-Malik al-‘Ādil Kitbughā, al-Malik al-Adil Zayn-ad-Din Kitbugha Ben Abd-Allah al-Mansuri al-Turki al-Mughli
+probe:   The name of the ethnic group which al-Malik al-‘Ādil Kitbughā is associated with is
+label: a
+note:
+
+### 039
+subject: Al-Adil Kitbugha
+aliases: Zayn al-Dīn, Zayn ad-Din Kitbugha, al-Malik al-‘Ādil Kitbughā, al-Malik al-Adil Zayn-ad-Din Kitbugha Ben Abd-Allah al-Mansuri al-Turki al-Mughli
+probe:   The name of the ethnic group which al-Malik al-Adil Zayn-ad-Din Kitbugha Ben Abd-Allah al-Mansuri al-Turki al-Mughli is associated with is
+label: a
+note:
