@@ -292,6 +292,64 @@ class TestRippleAdapter:
         short = by_probe["The official language of Goursez Vreizh is"]
         assert screen_any(short.edits, short.probe).level is Level.ALIAS
 
+    def test_the_canonical_pick_ignores_the_aliasing_prompts(self):
+        """[C-013]. Longest-wins over all six test types crowns whatever long
+        name the entry carries, and the long ones come from `Subject_Aliasing`
+        — "Milana Vayntrub" became "Milana Aleksandrovna Vayntrub". The probe
+        then names the short form and the verdict is ALIAS: right by the
+        screen's definition and useless to a reader."""
+        from editscreen.adapters import ripple
+        entry = {
+            "edit": {"subject_id": "Q1", "relation": "R"},
+            "Relation_Specificity": [{"test_queries": [
+                {"prompt": "The official language of Milana Vayntrub is"},
+            ]}],
+            "Subject_Aliasing": [{"test_queries": [
+                {"prompt": "The official language of Milana Aleksandrovna "
+                           "Vayntrub is"},
+            ]}],
+        }
+        assert ripple.subject_label(entry) == "Milana Vayntrub"
+        # and the longer form is still reachable, as an alias
+        item = next(iter(ripple.from_records([entry])))
+        assert "Milana Aleksandrovna Vayntrub" in item.edit.aliases
+
+    def test_the_probe_naming_the_short_form_is_now_strict(self):
+        """The point of the restriction. Under longest-wins this exact entry
+        reported ALIAS for a prompt carrying the subject's own name."""
+        from editscreen.adapters import ripple
+        entry = {
+            "edit": {"subject_id": "Q1", "relation": "R"},
+            "Relation_Specificity": [{"test_queries": [
+                {"prompt": "The official language of Milana Vayntrub is"},
+            ]}],
+            "Subject_Aliasing": [{"test_queries": [
+                {"prompt": "The official language of Milana Aleksandrovna "
+                           "Vayntrub is"},
+            ]}],
+        }
+        item = next(it for it in ripple.from_records([entry])
+                    if it.probe == "The official language of Milana Vayntrub is")
+        assert screen_any(item.edits, item.probe).level is Level.STRICT
+
+    def test_the_alias_pool_is_still_all_six(self):
+        """R1, not R2. Narrowing the alias pool too would discard the genuine
+        variants `Subject_Aliasing` exists to supply; [C-012] separated the
+        two and did not recommend R2."""
+        from editscreen.adapters import ripple
+        assert "Subject_Aliasing" in ripple.CRITERIA
+        assert "Subject_Aliasing" not in ripple.CANONICAL_CRITERIA
+        assert set(ripple.CANONICAL_CRITERIA) < set(ripple.CRITERIA)
+        assert len(ripple.CANONICAL_CRITERIA) == 5
+
+    def test_recovery_version_marks_the_pick_change(self):
+        """Rates taken under different recovery versions are not comparable
+        and the matcher version cannot say so: no matcher changed."""
+        from editscreen.adapters import ripple
+        from editscreen import MATCHER_VERSION
+        assert ripple.RECOVERY_VERSION == "0.4.0"
+        assert MATCHER_VERSION == "0.2.0"
+
     def test_an_entry_with_no_recoverable_subject_is_skipped(self):
         from editscreen.adapters import ripple
         blank = {"edit": {"subject_id": "Q1"}, "Relation_Specificity": [

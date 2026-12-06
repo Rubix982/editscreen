@@ -16,8 +16,14 @@ dependency this package has promised not to take.
 It is not needed. The corpus materialises the subject in its own test
 prompts — "The place of birth of Leo Arons is" — so the label can be read
 back out of the entry that needs it. Measured over the three released
-subsets, this recovers a label for **80.3% of entries**: 75.0% on
-`recent`, 85.0% on `random`, 81.8% on `popular`.
+subsets, this recovers a label for **78.1% of entries**: 74.9% on
+`recent`, 80.1% on `random`, 79.5% on `popular`.
+
+Those figures are for recovery 0.4.0. Under 0.3.0 and earlier the canonical
+pick was taken across all six test types and read 75.0 / 85.0 / 81.8;
+restricting it to the non-aliasing types costs 0.1 / 4.9 / 2.3 points of
+entries and buys a pick that survives [C-013]. Both numbers are reported
+because the trade is real and `random` is the subset that pays for it.
 
 Report that per subset and never pooled. The subsets differ by ten points
 because they are built from different slices of Wikidata, and a single
@@ -68,6 +74,18 @@ CRITERIA = (
     "Forgetfulness",
 )
 
+#: The criteria the CANONICAL SUBJECT may be read from. `Subject_Aliasing`
+#: exists to state the subject's other names, so a pick taken across all six
+#: can crown an alias and then report the aliasing prompt as naming the
+#: subject -- the circularity [C-011] counted at 682 of 1,067 strict hits.
+#:
+#: Every candidate is still passed on as an alias; only the pick is narrowed.
+#: Measured on 39 prompts where this rule and the unrestricted one disagree,
+#: labelled twice with 36 of 39 agreement: restricted right **89.6%**,
+#: longest-wins-over-everything **1.9%**, a gap of +87.7 points with a 95%
+#: interval of [+68.6, +99.9]. See [C-013].
+CANONICAL_CRITERIA = tuple(c for c in CRITERIA if c != "Subject_Aliasing")
+
 # The shapes a materialised subject takes in this corpus, lifted from the
 # [R-013] measurement that counted them. Anchored at the end, or followed
 # by a clause marker, because an unanchored ".+?" swallows the relation.
@@ -97,11 +115,15 @@ _CLAUSE = re.compile(r",\s+which\b")
 #: Bumped whenever the recovered string can change for the same input. Rates
 #: taken under different values are NOT comparable, and the matcher version does
 #: not capture this because the matchers are untouched.
-RECOVERY_VERSION = "0.3.0"
+RECOVERY_VERSION = "0.4.0"
 
 
-def candidates(entry: dict) -> list[str]:
+def candidates(entry: dict, criteria: tuple[str, ...] = CRITERIA) -> list[str]:
     """Every subject-shaped string this entry's own prompts offer.
+
+    `criteria` narrows which test types are read. The default is all six,
+    which is what the ALIAS pool wants; `CANONICAL_CRITERIA` is what the
+    canonical pick wants, and `subject_label` passes it.
 
     SORTED, and that is not cosmetic. `max` over a set is nondeterministic
     when two candidates tie on length, and two runs of the original
@@ -109,7 +131,7 @@ def candidates(entry: dict) -> list[str]:
     between runs is not a rate.
     """
     found: set[str] = set()
-    for criterion in CRITERIA:
+    for criterion in criteria:
         for group in entry.get(criterion) or []:
             for query in (group or {}).get("test_queries") or []:
                 prompt = (query or {}).get("prompt")
@@ -129,7 +151,7 @@ def candidates(entry: dict) -> list[str]:
 
 
 def subject_label(entry: dict) -> str | None:
-    """The longest candidate, or None.
+    """The longest candidate from the non-aliasing test types, or None.
 
     Longest because an entry carries its subject in several shapes — "Leo
     Arons" and "Martin Leo Arons" — and the longest is the likeliest to be
@@ -137,8 +159,16 @@ def subject_label(entry: dict) -> str | None:
     unclassifiable, more than a third of the corpus, which is not a
     measurement. A prompt carrying only the shorter form is still caught,
     because the shorter forms are passed on as aliases.
+
+    FROM `CANONICAL_CRITERIA`, NOT ALL SIX, since 0.4.0. Longest-wins over
+    every test type reaches for whatever long name the entry happens to
+    carry — "Milana Vayntrub" became "Milana Aleksandrovna Vayntrub", "Hulk"
+    became "Robert Bruce Banner" — and those long forms come from
+    `Subject_Aliasing`. The probe then names the short form and the verdict
+    is ALIAS: right by definition and useless to a reader. [C-013] measured
+    the restriction right 89.6% against 1.9% where the two disagree.
     """
-    cands = candidates(entry)
+    cands = candidates(entry, CANONICAL_CRITERIA)
     return max(cands, key=len) if cands else None
 
 
@@ -146,6 +176,9 @@ def _edit(entry: dict) -> Edit | None:
     subject = subject_label(entry)
     if subject is None:
         return None
+    # The ALIAS pool stays the full six. Narrowing it too would discard the
+    # genuine name variants `Subject_Aliasing` exists to supply, which is the
+    # R2 that [C-012] separated from R1 and did not recommend.
     others = tuple(c for c in candidates(entry) if c != subject)
     return Edit(
         subject=subject,

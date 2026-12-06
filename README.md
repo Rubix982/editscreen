@@ -106,9 +106,11 @@ Reads all four released MQuAKE files, which share one record shape. Each case's 
 editscreen random.json --adapter ripple
 ```
 
-RippleEdits names its subject by Wikidata QID and leaves the slot blank in some prompts, so there is no string to look for. There is no knowledge base here and there is not going to be one. Instead the label is read back out of the entry's own test prompts, which materialise it — "The official language of Goursez Vreizh is". That recovers a subject for **75.0% of `recent`, 85.0% of `random` and 81.8% of `popular`**.
+RippleEdits names its subject by Wikidata QID and leaves the slot blank in some prompts, so there is no string to look for. There is no knowledge base here and there is not going to be one. Instead the label is read back out of the entry's own test prompts, which materialise it — "The official language of Goursez Vreizh is". That recovers a subject for **74.9% of `recent`, 80.1% of `random` and 79.5% of `popular`**.
 
-Report those per subset and never pooled; the subsets are built from different slices of Wikidata and a single 80.3% describes no file anyone can download. Entries whose subject cannot be read are skipped entirely, the command says how many, and `ripple.coverage(path)` returns the numbers — because emitting them would report them CLEAN, and a false clean is the one error this package exists to prevent.
+Since 0.2.0a5 the pick is taken only from the five non-aliasing test types, because `Subject_Aliasing` exists to state a subject's *other* names and a pick across all six could crown one. That costs 0.1 / 4.9 / 2.3 points of coverage against the 75.0 / 85.0 / 81.8 the earlier rule read, and buys a pick measured right **89.6%** against **1.9%** where the two disagree. Every candidate is still passed on as an alias.
+
+Report those per subset and never pooled; the subsets are built from different slices of Wikidata and a single pooled figure describes no file anyone can download. Entries whose subject cannot be read are skipped entirely, the command says how many, and `ripple.coverage(path)` returns the numbers — because emitting them would report them CLEAN, and a false clean is the one error this package exists to prevent.
 
 ## Which number to quote
 
@@ -121,6 +123,8 @@ Neither rate bounds **identifiability**. A probe that picks the subject out by d
 **That advice now rests on two corpora rather than one, and the second does not hand the screen its subject.** 180 further items were drawn from RippleEdits — its three subsets crossed with the three verdicts — and labelled with a fifth letter meaning *the recovered subject is not this entry's subject at all*. The strict rule was right on every flagged item in all three subsets, and that fifth letter was never used: on 166 distinct entries the longest-candidate recovery named the right entity every time.
 
 So a strict hit means what it means on MQuAKE even where the subject had to be recovered rather than read. What the recovery gets wrong is the *shape* of the string, not the entity — 28 of the 180 carried a trailing clause from the benchmark's own phrasing, which costs recall and cannot cost precision.
+
+**Both of those shape defects are fixed in 0.2.0a5, and fixing them moved every RippleEdits rate.** The clause is trimmed, and the canonical pick no longer reads the aliasing prompts. Strict goes 0.7959 / 0.5190 / 0.5641 to **0.8454 / 0.7639 / 0.7286**; the named-or-varied rate moves by less than half a point on all three. Any RippleEdits rate from 0.2.0a4 or earlier was taken under a different recovery and is not comparable — `ripple.RECOVERY_VERSION` is what tells them apart, since no matcher changed and `MATCHER_VERSION` cannot.
 
 ## Your own data
 

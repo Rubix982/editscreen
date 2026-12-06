@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.2.0a5 — 2026-12-06
+
+The rule that picks the subject's name was the one deciding the rates.
+
+- **The canonical subject is now read from the five non-aliasing test types.** `Subject_Aliasing` exists to state a subject's *other* names, so a pick taken across all six could crown an alias and then report that same aliasing prompt as naming the subject. Measured on **39 prompts where the two rules disagree**, labelled independently twice with **36 of 39 agreement**: the restricted pick is right **89.6%**, longest-wins-over-everything **1.9%**, a gap of **+87.7 points [68.6, 99.9]**. Every candidate is still passed on as an alias; only the pick narrowed. `RECOVERY_VERSION` is **0.4.0**.
+- **A relative clause is prompt text and no longer survives into a name.** RippleEdits writes negated attributes inline — *"Dakhovskaya, which is not Russian, is …"* — and the longest candidate carried a clause for **577 of 3,818 entries (15.1%)**. None do now.
+- **Those two are one change, because the first was invisible until the second landed.** Trimming alone does not beat the rule it replaced: on its own 43-item draw it scored **57.3% against 41.6%**, +15.7 points with an interval of **[−25.7, +54.5]** that contains zero. Trimming wins wherever it acts alone and loses `STRICT → ALIAS` fourteen to four, and **all eighteen items in that cell are the same mechanism** — removing the clause deletes the longest candidate, and longest-wins then reaches for whatever long name the entry carries. `Milana Vayntrub` became `Milana Aleksandrovna Vayntrub`; `Hulk` became `Robert Bruce Banner`. The probe names the short form, so the verdict was ALIAS: right by this package's own definition and useless to a reader.
+- **RippleEdits rates, and every one of them moves.** Strict goes **0.7959 → 0.8454** on `recent`, **0.5190 → 0.7639** on `random`, **0.5641 → 0.7286** on `popular`, against the 0.2.0a4 figures. The named-or-varied rate goes **0.8981 → 0.8979**, **0.9016 → 0.9047**, **0.8510 → 0.8484**. So the split is rule-dependent and the union is not — now shown across three recovery rules rather than two.
+- **The restriction is not free and both numbers are reported.** Entry coverage falls **0.1 / 4.9 / 2.3** points — 1, 94 and 20 entries. Module coverage reads **74.9% / 80.1% / 79.5%**, where 0.2.0a4 read 75.0 / 85.0 / 81.8. `random` pays for this and the figure is stated rather than buried.
+- **What 89.6% is not.** It is measured on the **5,359 of 38,092** screened prompts where the two rules disagree. It says which rule is right there. It is **not** a corpus-wide precision figure for the restricted rule and must not be quoted as one.
+- **No matcher changed.** `MATCHER_VERSION` is still `0.2.0` and every MQuAKE rate is untouched — MQuAKE hands the screen a subject string and has no recovery step. Both changes are to recovery, which is why `RECOVERY_VERSION` exists.
+- **The two earlier recovery defects stay recorded and unfixed**: a title surviving as a derived variant, and a surname suppressed after a middle initial. The wrong-form case — `Philippine presidential election, 2022` against `2022 Philippine presidential election` — is a different rendering of the name rather than prompt text glued on, and neither change here touches it.
+- Tests 44 → **48**, four of them pinning the canonical pick and none of which existed to catch it.
+
+
 ## 0.2.0a4 — 2026-11-24
 
 The strict rule meets a benchmark that does not hand it the subject.
