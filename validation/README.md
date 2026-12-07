@@ -146,6 +146,25 @@ python3 validation/sample_human.py --alias
 
 `labels.alias.human.txt` is 10 items from the **held-out** MQuAKE set, which is where the 90.2% is measured — 5 from each released file, and that set is alias-only, so there is nothing else in it to draw. `labels.ripple-alias.human.txt` is 12, ten of them alias. Score them against `holdout.json` and `sample.ripple.json` respectively — **not** against `sample.json`, whose item ids collide with the holdout's and would rejoin the labels to the wrong items without erroring.
 
+### The level draw, under the rule that ships: 92.6%
+
+Thirty-six prompts that **0.2.0a5 itself** calls `ALIAS`, twelve per subset, seed `20261207`, labelled independently twice. `sample.ripple-level.json`, `labels.ripple-level.{claude,human}.txt`.
+
+**It could not come from `sample.ripple.json`.** That sample was drawn on 24 November under the pre-a5 recovery and its `random/ALIAS` stratum holds 4,489 items against a5's 1,598, so drawing from it would have measured what an *old* rule called `ALIAS`. `sample_human.py`'s `draw()` only resamples an existing sample, so this goes through `sample.py` with a focused `--plan`. Disjoint from every previously labelled item by the **global item key** rather than the sample-local id: 180 excluded, overlap zero.
+
+| | level is right | flag is right |
+| --- | --- | --- |
+| human pass | **92.6% [84.9, 100.0]** | 95.3% [88.7, 100.0] |
+| sealed model pass | 93.4% [85.6, 100.0] | 96.1% [90.2, 100.0] |
+
+Per subset, human pass, twelve items each: `recent` 91.7%, `random` 100.0%, `popular` 83.3%. Those rest on twelve items apiece and are not quotable alone; the headline is the reweighted figure.
+
+**Agreement is 32 of 36, and the four disagreements run in both directions.** Both passes produced 33 `a`, which is a coincidence — comparing distributions would have shown perfect agreement where there is none. Two disagreements are the description boundary, `"the father of Jesus"` and `"Cassius Agrippa"`. Two are name forms the benchmark supplies as aliases in a corrupted spelling — `"Jmmanuel"` for Jesus Christ, `"Bill Şenkli"` for Bill Shankly — read as a variant by one labeller and as pointing at nobody by the other.
+
+**This is not a paired comparison with the 20.3% below.** Different draw, different rule, different items. The earlier figure's seven failures were recovery faults and a5 addresses all of them, so the jump is *consistent with* that fix having worked; it does not measure it. Every interval here touches 100% at the top, so these are bounded below and not above by this draw.
+
+**The one level failure is still a recovery fault, which is worth saying because it was predicted not to be.** Item 001: the subject is `Victoria`, the probe says `Victoria`, and the screen read that against its recovered `Victoria of the United Kingdom` — a full-name match scoring as partial because the recovered string is longer than the entity's own label. The two matcher-side modes that were predicted to account for the residue, a surname suppressed after a middle initial and a title surviving as a derived variant, do not appear in this draw at all.
+
 ### The second RippleEdits alias draw: the rule passes, and the LEVEL is what fails
 
 Twelve fresh items, drawn 2026-11-28 with `sample_human.py --alias2`, disjoint from both earlier human passes and from each other. It exists because the first twelve were labelled while `label.py` was failing to print the `also:` line — see below — so the alias list the file was holding was never on screen.
