@@ -1,4 +1,8 @@
-"""RippleEdits (Cohen et al., TACL 2024), read without a knowledge base.
+"""
+editscreen.adapters.ripple
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+RippleEdits (Cohen et al., TACL 2024), read without a knowledge base.
 
     editscreen recent.json --adapter ripple
 

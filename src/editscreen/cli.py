@@ -1,4 +1,15 @@
-"""Command line entry point, because many users will never import anything."""
+"""
+editscreen.cli
+~~~~~~~~~~~~~~
+
+Command line entry point, because many users will never import anything.
+
+    editscreen mydata.json
+    editscreen MQuAKE-CF-3k.json --adapter mquake
+    editscreen random.json --adapter ripple --json
+
+- License: MIT
+"""
 
 from __future__ import annotations
 

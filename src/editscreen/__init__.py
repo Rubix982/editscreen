@@ -1,4 +1,8 @@
-"""Screen knowledge-editing evaluation items for contamination.
+"""
+editscreen
+~~~~~~~~~~
+
+Screen knowledge-editing evaluation items for contamination.
 
 The question, in one sentence: **given a knowledge edit and an evaluation
 probe, does the probe identify the edited subject?**
@@ -11,6 +15,8 @@ Nothing here loads a model, computes a gradient, or applies an edit. The
 property being measured belongs to how the evaluation item was written,
 not to how the weights were changed, so the answer is the same whether
 the edit came from ROME, MEMIT, fine-tuning or a human.
+
+- License: MIT
 """
 
 from .report import Report

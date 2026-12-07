@@ -1,4 +1,8 @@
-"""Does a name variant of the subject occur, where the full form does not?
+"""
+editscreen.matchers.alias
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Does a name variant of the subject occur, where the full form does not?
 
 Two sources, kept apart because they have different error profiles.
 
@@ -89,6 +93,22 @@ def derived_variants(subject: str) -> list[str]:
     are the main source of derived false positives; the name is given in
     family-first order, where this labels the parts backwards (harmless,
     since both parts are emitted either way).
+
+    :param subject: the subject's full name.
+
+    :return: the name parts worth looking for, longest-first. Empty for a
+        mononym -- there is no part of "Cher" that is not "Cher".
+
+    Usage::
+
+        >>> from editscreen.matchers.alias import derived_variants
+        >>> derived_variants("Henry Mackenzie")
+        ['Henry', 'Mackenzie']
+
+        A mononym derives nothing, so it is STRICT or it is nothing:
+
+        >>> derived_variants("Cher")
+        []
     """
     parts = [p for p in subject.split() if p.lower() not in _PARTICLES]
     if len(parts) < 2:
@@ -128,6 +148,37 @@ def _belongs_to_another_name(probe: str, start: int, subject: str) -> str | None
 
 
 def check(probe: str, edit: Edit) -> Evidence | None:
+    """Does a name variant occur, where the full form does not?
+
+    Caller-supplied aliases are tried first and are not second-guessed:
+    the caller knows something the package cannot derive. Derived variants
+    are tried after, and are guarded against matching the tail of someone
+    else's name.
+
+    :param probe: the evaluation item's question text.
+    :param edit: the edit whose subject is being looked for. Both
+        `edit.subject` and `edit.aliases` are read.
+
+    :return: evidence whose `rule` says which source fired --
+        `'alias.supplied'` or `'alias.derived'` -- or None.
+
+    Usage::
+
+        >>> from editscreen import Edit
+        >>> from editscreen.matchers.alias import check
+        >>> ev = check("Mackenzie wrote", Edit(subject="Henry Mackenzie"))
+        >>> ev.rule
+        'alias.derived'
+        >>> ev.note
+        "name part of 'Henry Mackenzie'; derived, not supplied"
+
+        A supplied alias is reported as supplied, because the two have
+        different error profiles and merging them would hide that:
+
+        >>> edit = Edit(subject="Henry Mackenzie", aliases=("The Man of Feeling",))
+        >>> check("The Man of Feeling appeared", edit).rule
+        'alias.supplied'
+    """
     for a in edit.aliases:
         span = find(probe, a)
         if span is not None:

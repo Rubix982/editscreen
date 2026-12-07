@@ -1,4 +1,8 @@
-"""Load items from MQuAKE, in the format the authors released.
+"""
+editscreen.adapters.mquake
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Load items from MQuAKE, in the format the authors released.
 
 MQuAKE asks multi-hop questions about facts it has edited, so it is the
 benchmark where the question this package screens for matters most: if a
