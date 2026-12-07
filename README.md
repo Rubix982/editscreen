@@ -100,6 +100,10 @@ pip install editscreen          # alpha; pip resolves it with no --pre needed
 pip install -e ".[dev]"         # from a clone
 ```
 
+**[API reference](https://rubix982.github.io/open-concept-lab/packages/editscreen)** — every public name, its real signature, what each argument is for, and a runnable example. Generated from the docstrings in this repository, so it cannot describe a version of the code that does not exist.
+
+Contributing: [`CONTRIBUTING.md`](CONTRIBUTING.md), which leads with the one rule particular to a measurement instrument — a change to a matcher makes old rates *incomparable*, not merely different. [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
+
 Requires Python 3.10+.
 
 ## Benchmarks it reads directly
