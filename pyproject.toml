@@ -24,7 +24,7 @@ classifiers = [
 dependencies = []
 
 [project.optional-dependencies]
-dev = ["pytest>=8"]
+dev = ["pytest>=8", "ruff>=0.6", "build>=1.2"]
 
 [project.scripts]
 editscreen = "editscreen.cli:main"
@@ -36,6 +36,17 @@ Issues = "https://github.com/Rubix982/editscreen/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.ruff]
+# 96, because that is what the existing code already fits in. A limit
+# chosen to match the code is a limit that does not reformat it.
+line-length = 96
+src = ["src"]
+
+[tool.ruff.lint]
+# E501 is left to the formatter; a docstring example that must match real
+# output verbatim is not always free to wrap.
+ignore = ["E501"]
 
 [tool.pytest.ini_options]
 # `src` is in testpaths because the Usage:: blocks in the docstrings ARE
