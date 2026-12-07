@@ -177,16 +177,29 @@ def main() -> int:
     for dotted in MODULES:
         m = importlib.import_module(dotted)
         doc = parse(inspect.getdoc(m))
-        entries = []
+        entries, reexports = [], []
         for n in public(m):
             obj = getattr(m, n, None)
             if obj is None or not (inspect.isfunction(obj) or inspect.isclass(obj)):
                 continue
-            if getattr(obj, "__module__", None) != dotted and dotted != "editscreen":
+            home = getattr(obj, "__module__", None)
+            if home != dotted:
+                # Defined elsewhere and re-exported here. The package root
+                # exists so `from editscreen import screen` works; it is an
+                # IMPORT SURFACE, not a second place things are defined.
+                # Documenting the full entry under both reads as two
+                # functions with one body, so the root gets an index of
+                # names and where each lives, and nothing is said twice.
+                if dotted == "editscreen":
+                    summary = (parse(inspect.getdoc(obj))["prose"].split("\n")[0]
+                               or "").strip()
+                    reexports.append({"name": n, "defined_in": home,
+                                      "summary": summary})
                 continue
             entries.append(describe(obj, n))
         mods.append({"module": dotted, "summary": doc["prose"].split("\n")[0],
-                     "prose": doc["prose"], "entries": entries})
+                     "prose": doc["prose"], "entries": entries,
+                     "reexports": reexports})
 
     Path(a.out).write_text(json.dumps(
         {"package": "editscreen", "version": editscreen.__version__,
