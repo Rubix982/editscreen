@@ -44,7 +44,11 @@ editscreen 0.2.0 — 5 items
 
 Measured, on two benchmarks, against 441 items labelled by hand. The strict rule has not yet been seen to be wrong: **100%** on 261 MQuAKE items and **100%** on each of RippleEdits' three subsets. The derived-alias rule is right **90.2% [75.8, 100.0]** on a held-out MQuAKE draw and 95–100% per RippleEdits subset.
 
-`validation/` holds the sample, the labels, the scorer and the limits — including the one that matters most, which is that the labels were produced by a model and the human agreement check is still outstanding.
+**Those labels are no longer one annotator's word.** Blind second passes, drawn and filled on 2026-11-24 without sight of the first: **25 of 25 agreement on MQuAKE, 22 of 25 on RippleEdits**, over thirty items the matcher called `STRICT` with **no disagreement between labellers and no error against either**. The two later paired draws agree **35 of 39** and **36 of 39**. That does not enlarge the sample the headline rests on — still the 121 `STRICT` items of the first pass, rule-of-three bounds 7.5% / 14% / 15% per stratum — and every precision figure here should be quoted with the agreement rate beside it. Two error rates, both named, is honest; one hidden is not.
+
+All three RippleEdits disagreements sit on one boundary and none is on a `STRICT` item: a name variant Wikidata does not list. That is the alias rule's territory, not the strict rule's.
+
+`validation/` holds the sample, the labels, the scorer and the limits.
 
 ## What it does not do
 
@@ -70,6 +74,10 @@ Whether your number moves when you drop the first set is a question about your e
 
 **`STRICT` is a lower bound, and that is why it is the headline.** Everything it finds is really there. It misses every item that identifies the subject some other way, so the true rate is higher than the reported one, never lower.
 
+**The flag is reliable; the LEVEL is the part that fails.** On twelve fresh RippleEdits items labelled blind, every item the screen flagged really did name its subject — alias precision **100%** on all three subsets. Scored on which *level* it assigned, the same draw reads **20.3% [6.2, 36.2]**: seven of the twelve were `ALIAS` where the subject is named in full and the answer is `STRICT`. The probe is not the problem in any of them. The string the adapter *recovered* is, so `STRICT` cannot fire and the item falls through to a derived part-match.
+
+**Four of those seven were the trailing clause, which 0.2.0a5 fixes; three were the wrong form of the name, which it does not.** So that 20.3% was measured on 0.2.0a4's recovery and **has not been re-measured since the fix** — it is a floor on what a5 would score, not a5's number. Until it is re-measured: **trust the flag, and treat the `STRICT`/`ALIAS` split on RippleEdits as unquotable.** `report.ids()` is unaffected, because it is the flag.
+
 **`IDENTIFIABLE` is not implemented.** *"The author of The Man of Feeling was born in"* names Henry Mackenzie without containing his name, and detecting that needs a knowledge base or a model. When it lands it will ship as an optional extra and its number will stay in its own column, never folded into the headline — a disputed headline rate would cost more than the extra coverage is worth.
 
 ## Known failure modes
@@ -81,6 +89,7 @@ Stated here rather than discovered by a reader:
 - **Pronouns are invisible.** A probe saying "he" after a subject named in an earlier turn is scored `CLEAN`.
 - **One probe, no context.** Items whose probe depends on a surrounding conversation are screened on the probe alone.
 - **A surname after a middle initial is suppressed.** The guard that drops a match belonging to a neighbouring name reads the word before it, and in "William H. Gates III" that word is an initial. Found on the RippleEdits draw, where it accounts for most of the misses, and deliberately not fixed there — see `validation/README.md` on why a fix is never scored on the sample that produced it.
+- **The recovered subject can be the right entity under the wrong form.** On RippleEdits, where the subject is recovered from the prompts rather than given, the recovery can produce `Philippine presidential election, 2022` for `2022 Philippine presidential election`, or `St Illtyd Castle Mound` for `St Illtyd's Motte`. The entity is right and the string is not, so a probe naming the subject in full scores `ALIAS` instead of `STRICT`. **Not fixed in 0.2.0a5**, which fixes the trailing-clause cause beside it; neither candidate recovery rule addresses this one, because both choose *which* candidate wins and this is about the *form* of the string once chosen.
 - **Titles survive as derived variants.** "Princess", "Count", "Sir" are not in the generic-word list, so "Princess Alice of Battenberg" can match on "Princess" alone. Both of the two false positives in the RippleEdits draw were this shape or its family-name cousin, "Ursula von Baden" against "Agnes of Baden".
 
 ## Install
@@ -125,6 +134,8 @@ Neither rate bounds **identifiability**. A probe that picks the subject out by d
 So a strict hit means what it means on MQuAKE even where the subject had to be recovered rather than read. What the recovery gets wrong is the *shape* of the string, not the entity — 28 of the 180 carried a trailing clause from the benchmark's own phrasing, which costs recall and cannot cost precision.
 
 **Both of those shape defects are fixed in 0.2.0a5, and fixing them moved every RippleEdits rate.** The clause is trimmed, and the canonical pick no longer reads the aliasing prompts. Strict goes 0.7959 / 0.5190 / 0.5641 to **0.8454 / 0.7639 / 0.7286**; the named-or-varied rate moves by less than half a point on all three. Any RippleEdits rate from 0.2.0a4 or earlier was taken under a different recovery and is not comparable — `ripple.RECOVERY_VERSION` is what tells them apart, since no matcher changed and `MATCHER_VERSION` cannot.
+
+**On RippleEdits, quote the flag and not the split.** The wrong-form defect above puts items that name their subject in full into `ALIAS` rather than `STRICT`, so the strict rate here is a looser lower bound than it is on MQuAKE, where the subject is given rather than recovered. The named-or-varied rate is the one that does not move under a change of recovery rule — measured across three of them — and it is what to report when the comparison is between recovery rules rather than between your own conditions.
 
 ## Your own data
 

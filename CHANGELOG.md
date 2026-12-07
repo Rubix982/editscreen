@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0a6 — 2026-12-07
+
+Documentation only. No code changed, no rate moved, no matcher or recovery version moved.
+
+- **The README was advertising a gap that had been closed.** It said the validation labels "were produced by a model and the human agreement check is still outstanding". That check landed on 2026-11-24: **25 of 25 agreement on MQuAKE, 22 of 25 on RippleEdits**, thirty `STRICT` items across both with no disagreement between the two labellers and no error against either, and **35 of 39** and **36 of 39** on the two later paired draws. The weakest-sounding caveat in the package was describing a state it had left three weeks earlier.
+- **The finding that the LEVEL fails where the flag does not was missing entirely.** On twelve blind RippleEdits items, alias precision is **100%** on all three subsets and the level is right **20.3% [6.2, 36.2]** — seven of twelve are `ALIAS` where the subject is named in full. Stated now, with the part that keeps it honest: **four of those seven were the trailing clause that 0.2.0a5 fixed, three are the wrong form of the name and are not fixed**, and the figure has not been re-measured since. So it is a floor on what 0.2.0a5 would score, not its number. Until it is re-measured, trust the flag and treat the RippleEdits `STRICT`/`ALIAS` split as unquotable. `report.ids()` is the flag and is unaffected.
+- **The wrong-form defect joins the known failure modes.** `Philippine presidential election, 2022` for the subject `2022 Philippine presidential election`; `St Illtyd Castle Mound` for `St Illtyd's Motte`. Right entity, wrong string, so a probe naming the subject in full scores `ALIAS`. Neither candidate recovery rule addresses it, because both decide *which* candidate wins and this is the *form* of the string once chosen.
+- **"Which number to quote" now agrees with the above** rather than leaving a reader to join two sections: on RippleEdits the strict rate is a looser lower bound than on MQuAKE, where the subject is given rather than recovered, and the named-or-varied rate is the one that holds across recovery rules.
+
 ## 0.2.0a5 — 2026-12-06
 
 The rule that picks the subject's name was the one deciding the rates.
