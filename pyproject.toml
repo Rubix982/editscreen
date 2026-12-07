@@ -38,4 +38,10 @@ Issues = "https://github.com/Rubix982/editscreen/issues"
 where = ["src"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+# `src` is in testpaths because the Usage:: blocks in the docstrings ARE
+# tests. Every example in this package runs with no model, no network and
+# no key, so an example that stops being true fails the suite instead of
+# quietly misleading a reader -- which is the usual fate of documentation
+# examples that cannot be executed.
+testpaths = ["tests", "src"]
+addopts = "--doctest-modules"
