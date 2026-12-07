@@ -297,6 +297,21 @@ def subject_truth(bench: Bench, data: Path, clusters: set[str],
     return {c: dict(rows.get(q, {}), qid=q) for c, q in qids.items()}
 
 
+RECOVERY_VERSION: str | None = None
+
+
+def _recovery_version(name: str) -> str | None:
+    """The recovery rule a sample's verdicts were produced under, if any.
+
+    MQuAKE hands the screen a subject string and has no recovery step, so it
+    has no version and the key is simply absent there.
+    """
+    if name != "ripple":
+        return None
+    from editscreen.adapters import ripple as _r  # noqa: PLC0415
+    return getattr(_r, "RECOVERY_VERSION", None)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--adapter", choices=sorted(BENCHES), default="mquake")
@@ -316,6 +331,8 @@ def main() -> int:
     args = ap.parse_args()
 
     bench = BENCHES[args.adapter]
+    global RECOVERY_VERSION
+    RECOVERY_VERSION = _recovery_version(bench.name)
     suffix = "" if bench.name == "mquake" else f".{bench.name}"
     data = args.data or bench.data
     out = args.out or HERE / f"labels{suffix}.txt"
@@ -395,6 +412,13 @@ def main() -> int:
         "seed": seed,
         "excluded_items": len(seen),
         "matcher_version": MATCHER_VERSION,
+        # The matcher version cannot signal a changed recovery, because a
+        # recovery change moves verdicts without touching a matcher. [C-012]
+        # is the card that found this and the sample drawn for it does not
+        # record which recovery produced its strata, so two samples taken
+        # under different rules look identical in their provenance. Recorded
+        # for any adapter that recovers a subject rather than being handed one.
+        **({"recovery_version": RECOVERY_VERSION} if RECOVERY_VERSION else {}),
         "editscreen_commit": editscreen_commit(),
         "stratum_sizes": sizes,
         "stratum_drawn": {"/".join(k): sum(1 for kk, _, _ in drawn if kk == k)

@@ -1,4 +1,10 @@
 {
+ "Q1037978": {
+  "aliases": [
+   "Jushi culture"
+  ],
+  "label": "Gushi culture"
+ },
  "Q10407367": {
   "aliases": [
    "Amaroo, New South Wales",
@@ -77,6 +83,14 @@
  "Q106868271": {
   "aliases": [],
   "label": "Bookplate: flower, circle"
+ },
+ "Q106921579": {
+  "aliases": [
+   "David Partridge",
+   "David A. Partridge",
+   "D. A. Partridge"
+  ],
+  "label": "David Allen Partridge"
  },
  "Q107636969": {
   "aliases": [
@@ -172,6 +186,12 @@
   ],
   "label": "Cristiano Ronaldo"
  },
+ "Q115926799": {
+  "aliases": [
+   "Abba Giwa"
+  ],
+  "label": "Alh.Abubakar shehu Abubakar III"
+ },
  "Q116062": {
   "aliases": [
    "Princess Victoria Alice Elizabeth Julia Marie of Battenberg",
@@ -191,6 +211,14 @@
    "Maria Katharina Hartmann"
   ],
   "label": "Maria Katharine Hartmann"
+ },
+ "Q116455259": {
+  "aliases": [
+   "Tyre D. Nichols",
+   "Deandre Nichols",
+   "Tyre Deandre Nichols"
+  ],
+  "label": "Tyre Nichols"
  },
  "Q11666": {
   "aliases": [
@@ -251,6 +279,31 @@
   ],
   "label": "ERF Plus"
  },
+ "Q130805": {
+  "aliases": [
+   "Georg Ludwig",
+   "George I, King of Great Britain, France and Ireland, Defender of the Faith, Duke of Brunswick-Lüneburg, Archtreasurer and Prince-Elector of the Holy Roman Empire",
+   "George I, King of Great Britain",
+   "George Louis, Archbannerbearer of the Holy Roman Empire and Prince-Elector, Duke of Brunswick-Lüneburg",
+   "George Louis",
+   "George Louis of Brunswick-Lüneburg",
+   "Duke George Louis of Brunswick-Lüneburg",
+   "George Louis of Hanover",
+   "George Louis, Elector of Hanover",
+   "George Louis Hanover",
+   "George Louis, Hereditary Prince of Brunswick-Lüneburg",
+   "George Hanover",
+   "George Louis, Electoral Prince of Hanover"
+  ],
+  "label": "George I of Great Britain"
+ },
+ "Q13360805": {
+  "aliases": [
+   "Marie-Anna Jonas",
+   "Marie Anna Jonas"
+  ],
+  "label": "Marie Jonas"
+ },
  "Q1356": {
   "aliases": [
    "Paschimbanga",
@@ -294,6 +347,12 @@
    "Gorsedd of Brittany"
   ],
   "label": "Goursez Vreizh"
+ },
+ "Q15441128": {
+  "aliases": [
+   "Barbara Bäsinger"
+  ],
+  "label": "Barbara Fugger"
  },
  "Q1553268": {
   "aliases": [
@@ -428,6 +487,14 @@
   ],
   "label": "Sembabule"
  },
+ "Q186350": {
+  "aliases": [
+   "The Father",
+   "Father",
+   "Eternal Father"
+  ],
+  "label": "God the Father"
+ },
  "Q18637166": {
   "aliases": [],
   "label": "Andrew Tate"
@@ -482,6 +549,12 @@
   ],
   "label": "Burlington Heights"
  },
+ "Q1993033": {
+  "aliases": [
+   "June Marie Salter"
+  ],
+  "label": "June Salter"
+ },
  "Q19975809": {
   "aliases": [
    "Joshua James Duggar",
@@ -508,6 +581,18 @@
  "Q202765": {
   "aliases": [],
   "label": "Kate Winslet"
+ },
+ "Q2057895": {
+  "aliases": [
+   "Donald Anthony Cerrone"
+  ],
+  "label": "Donald Cerrone"
+ },
+ "Q207457": {
+  "aliases": [
+   "William Shankly"
+  ],
+  "label": "Bill Shankly"
  },
  "Q208694": {
   "aliases": [
@@ -640,6 +725,12 @@
    "Alberta Bair Theater for the Performing Arts"
   ],
   "label": "Alberta Bair Theater"
+ },
+ "Q2437535": {
+  "aliases": [
+   "Princess Friederike Wilhelmine Luise Elisabeth Alexandrine of Prussia"
+  ],
+  "label": "Princess Alexandrine of Prussia"
  },
  "Q24663651": {
   "aliases": [
@@ -822,6 +913,14 @@
   "aliases": [],
   "label": "Jean de Carrouges"
  },
+ "Q319491": {
+  "aliases": [
+   "Shahid Khattar",
+   "Shahid Kapur",
+   "Shahid Pankaj Kapoor"
+  ],
+  "label": "Shahid Kapoor"
+ },
  "Q3308499": {
   "aliases": [
    "Michael John Savage",
@@ -923,6 +1022,25 @@
   ],
   "label": "María Antonieta Cámpoli"
  },
+ "Q38668629": {
+  "aliases": [
+   "Prince Louis",
+   "Prince Louis Arthur Charles of Cambridge",
+   "Louis Arthur Charles of Cambridge",
+   "Louis Cambridge",
+   "Louis of Cambridge",
+   "Prince Louis of Cambridge",
+   "Prince Louis of Cornwall and Cambridge",
+   "Prince Louis Arthur Charles of Cornwall and Cambridge",
+   "Louis of Cornwall and Cambridge",
+   "Louis Arthur Charles of Cornwall and Cambridge",
+   "Prince Louis Arthur Charles of Wales",
+   "Louis of Wales",
+   "Louis Arthur Charles of Wales",
+   "Louis Wales"
+  ],
+  "label": "Prince Louis of Wales"
+ },
  "Q39798788": {
   "aliases": [
    "Michael Knowles",
@@ -1008,6 +1126,19 @@
    "Camp Rucker Theatre"
   ],
   "label": "Fort Rucker Theatre"
+ },
+ "Q42493": {
+  "aliases": [
+   "Katheryn Elizabeth Hudson Perry",
+   "Katheryn Hudson",
+   "Katy Hudson",
+   "Katheryn Perry",
+   "Katheryn Brand",
+   "Keti Perri",
+   "Kety Perry",
+   "Katheryn Elizabeth Hudson"
+  ],
+  "label": "Katy Perry"
  },
  "Q42869": {
   "aliases": [
@@ -1142,6 +1273,14 @@
   ],
   "label": "Daniel G Gavin"
  },
+ "Q47469798": {
+  "aliases": [
+   "D. P. Starkey",
+   "Digby P. Starkey",
+   "Digby Starkey"
+  ],
+  "label": "Digby Pilot Starkey"
+ },
  "Q47504346": {
   "aliases": [
    "Ildete Ferreira",
@@ -1235,6 +1374,13 @@
   ],
   "label": "Count Palatine Francis Louis of Neuburg"
  },
+ "Q533558": {
+  "aliases": [
+   "Croatia-Slavonia",
+   "Croatia and Slavonia"
+  ],
+  "label": "Kingdom of Croatia-Slavonia"
+ },
  "Q5362573": {
   "aliases": [
    "Elizabeth Lynne Cheney Perry",
@@ -1257,6 +1403,12 @@
    "Fort Peck Summer Theater"
   ],
   "label": "Fort Peck Theater"
+ },
+ "Q54963482": {
+  "aliases": [
+   "César Romero"
+  ],
+  "label": "César A. Romero"
  },
  "Q5507541": {
   "aliases": [],
@@ -1323,6 +1475,12 @@
   ],
   "label": "Sean P. S. Gulick"
  },
+ "Q56665519": {
+  "aliases": [
+   "Ernest Moss Tipton"
+  ],
+  "label": "Ernest M. Tipton"
+ },
  "Q573246": {
   "aliases": [
    "Anthony S. Fauci",
@@ -1379,6 +1537,14 @@
    "Malgorzata Marciniak"
   ],
   "label": "Małgorzata Marciniak"
+ },
+ "Q6037184": {
+  "aliases": [
+   "Şehzade Mehmed Seyfeddin Efendi",
+   "Şehzade Seyfeddin",
+   "Şehzade Seyfeddin Efendi"
+  ],
+  "label": "Sehzade Mehmed Seyfeddin"
  },
  "Q61140533": {
   "aliases": [],
@@ -1446,6 +1612,12 @@
    "Richard Guy Ross Barlow"
   ],
   "label": "Richard Barlow"
+ },
+ "Q66559788": {
+  "aliases": [
+   "Andrés de Fonollosa"
+  ],
+  "label": "Berlin"
  },
  "Q6738903": {
   "aliases": [
@@ -1614,6 +1786,12 @@
   ],
   "label": "Stavros G. Livanos"
  },
+ "Q7608140": {
+  "aliases": [
+   "William Feilding"
+  ],
+  "label": "William Feilding, 3rd Earl of Denbigh"
+ },
  "Q7612157": {
   "aliases": [
    "Steven Jonathan Carlip"
@@ -1702,6 +1880,12 @@
   ],
   "label": "Robin Williams"
  },
+ "Q83648587": {
+  "aliases": [
+   "Charli Grace D'Amelio"
+  ],
+  "label": "Charli D'Amelio"
+ },
  "Q83653": {
   "aliases": [
    "Nur-ud-din Mohammad Salim",
@@ -1738,6 +1922,12 @@
   ],
   "label": "Joseph Stalin"
  },
+ "Q85621974": {
+  "aliases": [
+   "Lidia Bernik"
+  ],
+  "label": "Lidia S Bernik"
+ },
  "Q87015": {
   "aliases": [
    "Aleksandr Valterovich Litvinenko",
@@ -1750,6 +1940,28 @@
    "Elsa Shapiro"
   ],
   "label": "Elsa G Shapiro"
+ },
+ "Q87644162": {
+  "aliases": [
+   "Angela L Chiew",
+   "Angela L. Chiew"
+  ],
+  "label": "Angela Chiew"
+ },
+ "Q87929868": {
+  "aliases": [
+   "Ioanna Manolikaki"
+  ],
+  "label": "Ioanna I Manolikaki"
+ },
+ "Q88468261": {
+  "aliases": [
+   "Johanna Doorman",
+   "Johanna Jacobi",
+   "Johanna Maria Elisabeth Doorman",
+   "Johanna Maria Elisabeth Jacobi"
+  ],
+  "label": "Johanna Maria Elisabeth Doorman Jacobi"
  },
  "Q89990077": {
   "aliases": [
@@ -1788,6 +2000,26 @@
    "Subrata Pore"
   ],
   "label": "Subrata K Pore"
+ },
+ "Q92647396": {
+  "aliases": [
+   "Maaike Oosterveer"
+  ],
+  "label": "Maaike H Oosterveer"
+ },
+ "Q9439": {
+  "aliases": [
+   "Victoria, Queen of Great Britain",
+   "Alexandrina Victoria von Hannover",
+   "Princess Victoria of Kent",
+   "Queen of Great Britain Victoria",
+   "Queen Victoria",
+   "Victoria Hanover",
+   "Queen Victoria, Queen of the United Kingdom",
+   "Victoria Alexandrina",
+   "Alexandrina Hanover"
+  ],
+  "label": "Victoria"
  },
  "Q958840": {
   "aliases": [
@@ -1867,5 +2099,9 @@
  "Q99591407": {
   "aliases": [],
   "label": "Inoussa Kaboré"
+ },
+ "Q99726628": {
+  "aliases": [],
+  "label": "Cassius Lepidus"
  }
 }

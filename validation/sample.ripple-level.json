@@ -1,0 +1,601 @@
+{
+ "assignment": {
+  "001": {
+   "stratum": "popular/ALIAS",
+   "item": "popular:285:Compositionality_I:0:0",
+   "verdict": "ALIAS",
+   "cluster": "popular:285"
+  },
+  "002": {
+   "stratum": "recent/ALIAS",
+   "item": "recent:819:Subject_Aliasing:2:0",
+   "verdict": "ALIAS",
+   "cluster": "recent:819"
+  },
+  "003": {
+   "stratum": "recent/ALIAS",
+   "item": "recent:443:Compositionality_II:1:0",
+   "verdict": "ALIAS",
+   "cluster": "recent:443"
+  },
+  "004": {
+   "stratum": "popular/ALIAS",
+   "item": "popular:575:Subject_Aliasing:9:0",
+   "verdict": "ALIAS",
+   "cluster": "popular:575"
+  },
+  "005": {
+   "stratum": "popular/ALIAS",
+   "item": "popular:724:Subject_Aliasing:9:0",
+   "verdict": "ALIAS",
+   "cluster": "popular:724"
+  },
+  "006": {
+   "stratum": "random/ALIAS",
+   "item": "random:581:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "random:581"
+  },
+  "007": {
+   "stratum": "random/ALIAS",
+   "item": "random:45:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "random:45"
+  },
+  "008": {
+   "stratum": "popular/ALIAS",
+   "item": "popular:191:Subject_Aliasing:8:0",
+   "verdict": "ALIAS",
+   "cluster": "popular:191"
+  },
+  "009": {
+   "stratum": "random/ALIAS",
+   "item": "random:1465:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "random:1465"
+  },
+  "010": {
+   "stratum": "random/ALIAS",
+   "item": "random:1633:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "random:1633"
+  },
+  "011": {
+   "stratum": "recent/ALIAS",
+   "item": "recent:238:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "recent:238"
+  },
+  "012": {
+   "stratum": "recent/ALIAS",
+   "item": "recent:843:Subject_Aliasing:2:0",
+   "verdict": "ALIAS",
+   "cluster": "recent:843"
+  },
+  "013": {
+   "stratum": "recent/ALIAS",
+   "item": "recent:1863:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "recent:1863"
+  },
+  "014": {
+   "stratum": "random/ALIAS",
+   "item": "random:1509:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "random:1509"
+  },
+  "015": {
+   "stratum": "random/ALIAS",
+   "item": "random:790:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "random:790"
+  },
+  "016": {
+   "stratum": "recent/ALIAS",
+   "item": "recent:260:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "recent:260"
+  },
+  "017": {
+   "stratum": "popular/ALIAS",
+   "item": "popular:191:Subject_Aliasing:13:0",
+   "verdict": "ALIAS",
+   "cluster": "popular:191"
+  },
+  "018": {
+   "stratum": "random/ALIAS",
+   "item": "random:223:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "random:223"
+  },
+  "019": {
+   "stratum": "random/ALIAS",
+   "item": "random:518:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "random:518"
+  },
+  "020": {
+   "stratum": "popular/ALIAS",
+   "item": "popular:382:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "popular:382"
+  },
+  "021": {
+   "stratum": "popular/ALIAS",
+   "item": "popular:614:Subject_Aliasing:11:0",
+   "verdict": "ALIAS",
+   "cluster": "popular:614"
+  },
+  "022": {
+   "stratum": "recent/ALIAS",
+   "item": "recent:71:Subject_Aliasing:1:0",
+   "verdict": "ALIAS",
+   "cluster": "recent:71"
+  },
+  "023": {
+   "stratum": "recent/ALIAS",
+   "item": "recent:900:Subject_Aliasing:1:0",
+   "verdict": "ALIAS",
+   "cluster": "recent:900"
+  },
+  "024": {
+   "stratum": "recent/ALIAS",
+   "item": "recent:462:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "recent:462"
+  },
+  "025": {
+   "stratum": "popular/ALIAS",
+   "item": "popular:289:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "popular:289"
+  },
+  "026": {
+   "stratum": "recent/ALIAS",
+   "item": "recent:432:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "recent:432"
+  },
+  "027": {
+   "stratum": "popular/ALIAS",
+   "item": "popular:614:Subject_Aliasing:1:0",
+   "verdict": "ALIAS",
+   "cluster": "popular:614"
+  },
+  "028": {
+   "stratum": "popular/ALIAS",
+   "item": "popular:746:Subject_Aliasing:2:0",
+   "verdict": "ALIAS",
+   "cluster": "popular:746"
+  },
+  "029": {
+   "stratum": "random/ALIAS",
+   "item": "random:1561:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "random:1561"
+  },
+  "030": {
+   "stratum": "popular/ALIAS",
+   "item": "popular:682:Subject_Aliasing:3:0",
+   "verdict": "ALIAS",
+   "cluster": "popular:682"
+  },
+  "031": {
+   "stratum": "popular/ALIAS",
+   "item": "popular:332:Subject_Aliasing:1:0",
+   "verdict": "ALIAS",
+   "cluster": "popular:332"
+  },
+  "032": {
+   "stratum": "recent/ALIAS",
+   "item": "recent:1536:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "recent:1536"
+  },
+  "033": {
+   "stratum": "recent/ALIAS",
+   "item": "recent:1665:Compositionality_II:0:0",
+   "verdict": "ALIAS",
+   "cluster": "recent:1665"
+  },
+  "034": {
+   "stratum": "random/ALIAS",
+   "item": "random:1575:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "random:1575"
+  },
+  "035": {
+   "stratum": "random/ALIAS",
+   "item": "random:1347:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "random:1347"
+  },
+  "036": {
+   "stratum": "random/ALIAS",
+   "item": "random:379:Subject_Aliasing:0:0",
+   "verdict": "ALIAS",
+   "cluster": "random:379"
+  }
+ },
+ "adapter": "ripple",
+ "drawn": "2026-12-07",
+ "seed": 20261207,
+ "excluded_items": 180,
+ "matcher_version": "0.2.0",
+ "recovery_version": "0.4.0",
+ "editscreen_commit": "2fc9b744163addaad26d08b67c4527939c57a231-dirty",
+ "stratum_sizes": {
+  "recent/ALIAS": 848,
+  "random/ALIAS": 1593,
+  "popular/ALIAS": 1170
+ },
+ "stratum_drawn": {
+  "recent/ALIAS": 12,
+  "random/ALIAS": 12,
+  "popular/ALIAS": 12
+ },
+ "input_sha256": {
+  "recent": "2d08e8e586b3c70bc22f8b829356c185d5ff65be4057a752afa114c7d5d6c96d",
+  "random": "0b769a989df61c4d546cee80489484930fc2aeaa15039b2b35c1fe88944c88da",
+  "popular": "7c757a1cbb4bcc0390668b5cd3cad031a6bc4766e2ee2ae3b73a8aa960e80af2"
+ },
+ "coverage": {
+  "recent": {
+   "file": "recent.json",
+   "subset": "recent",
+   "entries": 1948,
+   "subject_recovered": 1460,
+   "rate": 0.7495,
+   "note": "entries whose subject label could not be read are skipped entirely; reporting them would mean reporting them CLEAN"
+  },
+  "random": {
+   "file": "random.json",
+   "subset": "random",
+   "entries": 1922,
+   "subject_recovered": 1539,
+   "rate": 0.8007,
+   "note": "entries whose subject label could not be read are skipped entirely; reporting them would mean reporting them CLEAN"
+  },
+  "popular": {
+   "file": "popular.json",
+   "subset": "popular",
+   "entries": 885,
+   "subject_recovered": 704,
+   "rate": 0.7955,
+   "note": "entries whose subject label could not be read are skipped entirely; reporting them would mean reporting them CLEAN"
+  }
+ },
+ "subject_truth": {
+  "random:1633": {
+   "label": "Digby Pilot Starkey",
+   "aliases": [
+    "D. P. Starkey",
+    "Digby P. Starkey",
+    "Digby Starkey"
+   ],
+   "qid": "Q47469798"
+  },
+  "random:1347": {
+   "label": "Johanna Maria Elisabeth Doorman Jacobi",
+   "aliases": [
+    "Johanna Doorman",
+    "Johanna Jacobi",
+    "Johanna Maria Elisabeth Doorman",
+    "Johanna Maria Elisabeth Jacobi"
+   ],
+   "qid": "Q88468261"
+  },
+  "random:581": {
+   "label": "Ioanna I Manolikaki",
+   "aliases": [
+    "Ioanna Manolikaki"
+   ],
+   "qid": "Q87929868"
+  },
+  "random:518": {
+   "label": "Maaike H Oosterveer",
+   "aliases": [
+    "Maaike Oosterveer"
+   ],
+   "qid": "Q92647396"
+  },
+  "random:1575": {
+   "label": "Ernest M. Tipton",
+   "aliases": [
+    "Ernest Moss Tipton"
+   ],
+   "qid": "Q56665519"
+  },
+  "random:1509": {
+   "label": "William Feilding, 3rd Earl of Denbigh",
+   "aliases": [
+    "William Feilding"
+   ],
+   "qid": "Q7608140"
+  },
+  "random:45": {
+   "label": "Gushi culture",
+   "aliases": [
+    "Jushi culture"
+   ],
+   "qid": "Q1037978"
+  },
+  "random:1561": {
+   "label": "David Allen Partridge",
+   "aliases": [
+    "David Partridge",
+    "David A. Partridge",
+    "D. A. Partridge"
+   ],
+   "qid": "Q106921579"
+  },
+  "random:790": {
+   "label": "Angela Chiew",
+   "aliases": [
+    "Angela L Chiew",
+    "Angela L. Chiew"
+   ],
+   "qid": "Q87644162"
+  },
+  "random:1465": {
+   "label": "Lidia S Bernik",
+   "aliases": [
+    "Lidia Bernik"
+   ],
+   "qid": "Q85621974"
+  },
+  "random:379": {
+   "label": "June Salter",
+   "aliases": [
+    "June Marie Salter"
+   ],
+   "qid": "Q1993033"
+  },
+  "random:223": {
+   "label": "César A. Romero",
+   "aliases": [
+    "César Romero"
+   ],
+   "qid": "Q54963482"
+  },
+  "popular:289": {
+   "label": "Shahid Kapoor",
+   "aliases": [
+    "Shahid Khattar",
+    "Shahid Kapur",
+    "Shahid Pankaj Kapoor"
+   ],
+   "qid": "Q319491"
+  },
+  "popular:614": {
+   "label": "George I of Great Britain",
+   "aliases": [
+    "Georg Ludwig",
+    "George I, King of Great Britain, France and Ireland, Defender of the Faith, Duke of Brunswick-Lüneburg, Archtreasurer and Prince-Elector of the Holy Roman Empire",
+    "George I, King of Great Britain",
+    "George Louis, Archbannerbearer of the Holy Roman Empire and Prince-Elector, Duke of Brunswick-Lüneburg",
+    "George Louis",
+    "George Louis of Brunswick-Lüneburg",
+    "Duke George Louis of Brunswick-Lüneburg",
+    "George Louis of Hanover",
+    "George Louis, Elector of Hanover",
+    "George Louis Hanover",
+    "George Louis, Hereditary Prince of Brunswick-Lüneburg",
+    "George Hanover",
+    "George Louis, Electoral Prince of Hanover"
+   ],
+   "qid": "Q130805"
+  },
+  "popular:746": {
+   "label": "Donald Cerrone",
+   "aliases": [
+    "Donald Anthony Cerrone"
+   ],
+   "qid": "Q2057895"
+  },
+  "popular:682": {
+   "label": "Katy Perry",
+   "aliases": [
+    "Katheryn Elizabeth Hudson Perry",
+    "Katheryn Hudson",
+    "Katy Hudson",
+    "Katheryn Perry",
+    "Katheryn Brand",
+    "Keti Perri",
+    "Kety Perry",
+    "Katheryn Elizabeth Hudson"
+   ],
+   "qid": "Q42493"
+  },
+  "popular:332": {
+   "aliases": [
+    "Joseph Vissarionovich Stalin",
+    "Josef Stalin",
+    "Joseph Vissarionovitch Stalin",
+    "Ioseb Besarionis dze Dzhugashvili",
+    "Ioseb Jugashvili",
+    "Uncle Joe",
+    "Ioseb Dzhugashvili",
+    "Joey Stalin",
+    "General Secretary Joseph Stalin",
+    "Stavros Papadopoulos",
+    "Koba",
+    "General Secretary Stalin",
+    "Yosif Dzhugashvili",
+    "Iosif Vissarionovich Dzhugashvili"
+   ],
+   "label": "Joseph Stalin",
+   "qid": "Q855"
+  },
+  "popular:575": {
+   "aliases": [
+    "Kanye Omari West",
+    "Ye",
+    "Yeezy",
+    "Kon the Louis Vuitton Don"
+   ],
+   "label": "Kanye West",
+   "qid": "Q15935"
+  },
+  "popular:724": {
+   "label": "Prince Louis of Wales",
+   "aliases": [
+    "Prince Louis",
+    "Prince Louis Arthur Charles of Cambridge",
+    "Louis Arthur Charles of Cambridge",
+    "Louis Cambridge",
+    "Louis of Cambridge",
+    "Prince Louis of Cambridge",
+    "Prince Louis of Cornwall and Cambridge",
+    "Prince Louis Arthur Charles of Cornwall and Cambridge",
+    "Louis of Cornwall and Cambridge",
+    "Louis Arthur Charles of Cornwall and Cambridge",
+    "Prince Louis Arthur Charles of Wales",
+    "Louis of Wales",
+    "Louis Arthur Charles of Wales",
+    "Louis Wales"
+   ],
+   "qid": "Q38668629"
+  },
+  "popular:285": {
+   "label": "Victoria",
+   "aliases": [
+    "Victoria, Queen of Great Britain",
+    "Alexandrina Victoria von Hannover",
+    "Princess Victoria of Kent",
+    "Queen of Great Britain Victoria",
+    "Queen Victoria",
+    "Victoria Hanover",
+    "Queen Victoria, Queen of the United Kingdom",
+    "Victoria Alexandrina",
+    "Alexandrina Hanover"
+   ],
+   "qid": "Q9439"
+  },
+  "popular:382": {
+   "label": "Charli D'Amelio",
+   "aliases": [
+    "Charli Grace D'Amelio"
+   ],
+   "qid": "Q83648587"
+  },
+  "popular:191": {
+   "aliases": [
+    "Yeshua ben-Yosef",
+    "Jesus of Nazareth",
+    "God the Son",
+    "Yeshua",
+    "Lord of Lords",
+    "Son of Man",
+    "Jesus",
+    "The Messiah",
+    "Christ",
+    "Son of God",
+    "Yahshua",
+    "Saviour of the world",
+    "Yehoshua",
+    "Jesus Christ of Nazareth",
+    "The Saviour",
+    "Christ Jesus",
+    "King of Kings",
+    "Emmanuel",
+    "Son of the lamb",
+    "Jesus the Christ",
+    "Jesus the Messiah"
+   ],
+   "label": "Jesus Christ",
+   "qid": "Q302"
+  },
+  "recent:1536": {
+   "label": "Barbara Fugger",
+   "aliases": [
+    "Barbara Bäsinger"
+   ],
+   "qid": "Q15441128"
+  },
+  "recent:1665": {
+   "label": "Cassius Lepidus",
+   "aliases": [],
+   "qid": "Q99726628"
+  },
+  "recent:900": {
+   "label": "Bill Shankly",
+   "aliases": [
+    "William Shankly"
+   ],
+   "qid": "Q207457"
+  },
+  "recent:260": {
+   "label": "Princess Alexandrine of Prussia",
+   "aliases": [
+    "Princess Friederike Wilhelmine Luise Elisabeth Alexandrine of Prussia"
+   ],
+   "qid": "Q2437535"
+  },
+  "recent:71": {
+   "aliases": [
+    "Donald Harvey Francks",
+    "Don Harvey Francks"
+   ],
+   "label": "Don Francks",
+   "qid": "Q1239152"
+  },
+  "recent:1863": {
+   "label": "Alh.Abubakar shehu Abubakar III",
+   "aliases": [
+    "Abba Giwa"
+   ],
+   "qid": "Q115926799"
+  },
+  "recent:843": {
+   "label": "Tyre Nichols",
+   "aliases": [
+    "Tyre D. Nichols",
+    "Deandre Nichols",
+    "Tyre Deandre Nichols"
+   ],
+   "qid": "Q116455259"
+  },
+  "recent:462": {
+   "label": "Marie Jonas",
+   "aliases": [
+    "Marie-Anna Jonas",
+    "Marie Anna Jonas"
+   ],
+   "qid": "Q13360805"
+  },
+  "recent:238": {
+   "label": "Kingdom of Croatia-Slavonia",
+   "aliases": [
+    "Croatia-Slavonia",
+    "Croatia and Slavonia"
+   ],
+   "qid": "Q533558"
+  },
+  "recent:432": {
+   "label": "Berlin",
+   "aliases": [
+    "Andrés de Fonollosa"
+   ],
+   "qid": "Q66559788"
+  },
+  "recent:819": {
+   "label": "Sehzade Mehmed Seyfeddin",
+   "aliases": [
+    "Şehzade Mehmed Seyfeddin Efendi",
+    "Şehzade Seyfeddin",
+    "Şehzade Seyfeddin Efendi"
+   ],
+   "qid": "Q6037184"
+  },
+  "recent:443": {
+   "label": "God the Father",
+   "aliases": [
+    "The Father",
+    "Father",
+    "Eternal Father"
+   ],
+   "qid": "Q186350"
+  }
+ }
+}
