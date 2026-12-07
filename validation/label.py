@@ -55,7 +55,7 @@ HELP = """\
 
 def blocks(lines: list[str]) -> list[tuple[int, int]]:
     """(start, end) line index of each `### nnn` block."""
-    starts = [i for i, l in enumerate(lines) if l.startswith("###")]
+    starts = [i for i, line in enumerate(lines) if line.startswith("###")]
     return [(s, e) for s, e in zip(starts, starts[1:] + [len(lines)])]
 
 

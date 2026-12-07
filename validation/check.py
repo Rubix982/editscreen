@@ -60,7 +60,7 @@ def main() -> int:
             print(f"{args.human} already exists — move it aside first")
             return 1
         src = args.blank.read_text().splitlines()
-        ids = sorted(l[3:].strip() for l in src if l.startswith("###"))
+        ids = sorted(ln[3:].strip() for ln in src if ln.startswith("###"))
         keep = set(random.Random(args.seed).sample(ids, min(args.draw, len(ids))))
 
         out, ident, block = [], None, []

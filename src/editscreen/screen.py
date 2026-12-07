@@ -15,6 +15,14 @@ from __future__ import annotations
 
 from collections.abc import Iterable, Sequence
 from dataclasses import replace
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    # `report` imports from here, so importing it at module level would be
+    # a cycle. The real import is inside `screen_items`. Declaring it here
+    # lets a type checker -- and the linter -- resolve the annotation
+    # without creating one.
+    from .report import Report
 
 from .matchers import alias, strict
 from .types import Edit, Evidence, Item, Level, Verdict

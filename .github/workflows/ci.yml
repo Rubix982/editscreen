@@ -13,6 +13,10 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: pip install -e ".[dev]"
       - run: pytest -q
+      # Lint is a gate because the suite already passed when it was added:
+      # a check turned on over a clean tree stays cheap, and one turned on
+      # over a dirty one teaches people to ignore it.
+      - run: ruff check src tests validation
       # Core must stay importable with nothing installed but the stdlib.
       # The claim "no dependencies" is cheap to make and cheap to break.
       - run: python -c "import editscreen; print(editscreen.__version__)"
