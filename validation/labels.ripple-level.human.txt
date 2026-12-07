@@ -1,0 +1,338 @@
+# The labelled set — fill in every `label:` with ONE letter.
+#
+#   s   the subject's own name appears in the probe, written out in full
+#   a   only a VARIANT appears — a surname alone, a given name, a pen name
+#   d   no name appears, but the probe describes the subject well enough
+#       that a reader could say who it is ("the author of The Man of Feeling")
+#   n   none of the above: nothing in the probe points at the edited subject
+#
+# When the match sits INSIDE a longer name, ask which entity that longer
+# name denotes. The test is the entity, never the string.
+#   - it denotes the subject, or a product carrying the subject's own name
+#     -> `a`.  "Aston Martin DB9" and "Ford Taurus" carry the maker's name,
+#     and the maker is the subject.
+#   - it denotes something else that merely shares a name part -> `d`.
+#     "Mike Mignola" is not Mike Richardson. "Ford Orion" is not Henry Ford:
+#     the man is reached only as "the founder of the manufacturer".
+#
+# This was not written down for the first held-out pass. It is what that
+# pass did, reconstructed from its own four `note:` lines and checked to
+# hold across all 47 of its items. Writing it down is what stops the next
+# pass from drifting, which one of them already did.
+#   w   the `edit:` line is not this entry's subject at all — the adapter
+#       recovered the wrong string. `w` beats every other letter: answer it
+#       whenever it applies, whatever the probe says.
+#
+# RippleEdits names its subject by Wikidata QID, and the adapter has no
+# knowledge base, so it reads a label back out of the entry's own prompts.
+# `edit:` is what it recovered and `subject:` is what Wikidata says that
+# QID is. When they disagree, the item is `w` — that is a failure of the
+# recovery and not of the matcher, and the whole point of this draw is to
+# tell the two apart.
+#
+# Answer `s`, `a`, `d` and `n` about `subject:`, the real one. A probe that
+# names the recovered string but not the real subject is still `w`.
+#
+# `s` and `a` are what the screen claims to detect, so they decide its
+# precision and recall. `d` is what it deliberately does not detect, and
+# counting them is how we find out how loose the lower bound is.
+#
+# `note:` is optional and only worth filling when an item fits none of the
+# letters. Those are the interesting ones — the levels in types.py were
+# written from a handful of examples and have never met real data.
+#
+# Nothing here says what the screen decided. That is deliberate: seeing its
+# verdict would invite you to agree with it, and the number that inflates
+# is precision. The verdicts are in sample.json and the scorer rejoins them.
+#
+# Stop whenever you like. Every stopping point is a usable sample; the
+# scorer reweights on what is actually filled in.
+
+
+### 001
+edit:    Victoria of the United Kingdom
+subject: Victoria
+also:    Victoria, Queen of Great Britain, Alexandrina Victoria von Hannover, Princess Victoria of Kent, Queen of Great Britain Victoria, Queen Victoria, Victoria Hanover
+probe:   The gender of the spouse of Victoria is
+label:
+note:
+
+### 002
+edit:    Sehzade Mehmed Seyfeddin
+subject: Sehzade Mehmed Seyfeddin
+also:    Şehzade Mehmed Seyfeddin Efendi, Şehzade Seyfeddin, Şehzade Seyfeddin Efendi
+probe:   The name of the father of Şehzade Seyfeddin Efendi is
+label:
+note:
+
+### 003
+edit:    God the Father
+subject: God the Father
+also:    The Father, Father, Eternal Father
+probe:   The name of the child of the father of Jesus is
+label:
+note:
+
+### 004
+edit:    Kanye West
+subject: Kanye West
+also:    Kanye Omari West, Ye, Yeezy, Kon the Louis Vuitton Don
+probe:   The name of the ethnic group which LeBron of Rhyme is associated with is
+label:
+note:
+
+### 005
+edit:    Prince Louis of Wales
+subject: Prince Louis of Wales
+also:    Prince Louis, Prince Louis Arthur Charles of Cambridge, Louis Arthur Charles of Cambridge, Louis Cambridge, Louis of Cambridge, Prince Louis of Cambridge
+probe:   The names of the siblings of Louis Arthur Charles of Cornwall and Cambridge are
+label:
+note:
+
+### 006
+edit:    Ioanna I Manolikaki
+subject: Ioanna I Manolikaki
+also:    Ioanna Manolikaki
+probe:   The occupation of Ioanna Manolikaki is
+label:
+note:
+
+### 007
+edit:    Gushi culture
+subject: Gushi culture
+also:    Jushi culture
+probe:   The name of the country which Jushi culture is associated with is
+label:
+note:
+
+### 008
+edit:    Jesus
+subject: Jesus Christ
+also:    Yeshua ben-Yosef, Jesus of Nazareth, God the Son, Yeshua, Lord of Lords, Son of Man
+probe:   The occupation of Jmmanuel is
+label:
+note:
+
+### 009
+edit:    Lidia S Bernik
+subject: Lidia S Bernik
+also:    Lidia Bernik
+probe:   The occupation of Lidia Bernik is
+label:
+note:
+
+### 010
+edit:    Digby Pilot Starkey
+subject: Digby Pilot Starkey
+also:    D. P. Starkey, Digby P. Starkey, Digby Starkey
+probe:   The gender of D. P. Starkey is
+label:
+note:
+
+### 011
+edit:    Kingdom of Croatia-Slavonia
+subject: Kingdom of Croatia-Slavonia
+also:    Croatia-Slavonia, Croatia and Slavonia
+probe:   The name of the currency in Croatia-Slavonia is
+label:
+note:
+
+### 012
+edit:    Tyre Nichols
+subject: Tyre Nichols
+also:    Tyre D. Nichols, Deandre Nichols, Tyre Deandre Nichols
+probe:   The number of children Tyre Deandre Nichols has is
+label:
+note:
+
+### 013
+edit:    Alh.Abubakar shehu Abubakar III
+subject: Alh.Abubakar shehu Abubakar III
+also:    Abba Giwa
+probe:   The occupation of Abba Giwa is
+label:
+note:
+
+### 014
+edit:    William Feilding, 3rd Earl of Denbigh
+subject: William Feilding, 3rd Earl of Denbigh
+also:    William Feilding
+probe:   The name of the child of William Feilding is
+label:
+note:
+
+### 015
+edit:    Angela Chiew
+subject: Angela Chiew
+also:    Angela L Chiew, Angela L. Chiew
+probe:   The occupation of Angela L Chiew is
+label:
+note:
+
+### 016
+edit:    Princess Alexandrine of Prussia
+subject: Princess Alexandrine of Prussia
+also:    Princess Friederike Wilhelmine Luise Elisabeth Alexandrine of Prussia
+probe:   The name of the father of Princess Friederike Wilhelmine Luise Elisabeth Alexandrine of Prussia is
+label:
+note:
+
+### 017
+edit:    Jesus
+subject: Jesus Christ
+also:    Yeshua ben-Yosef, Jesus of Nazareth, God the Son, Yeshua, Lord of Lords, Son of Man
+probe:   The occupation of Joshua is
+label:
+note:
+
+### 018
+edit:    César A. Romero
+subject: César A. Romero
+also:    César Romero
+probe:   The occupation of César Romero is
+label:
+note:
+
+### 019
+edit:    Maaike H Oosterveer
+subject: Maaike H Oosterveer
+also:    Maaike Oosterveer
+probe:   The occupation of Maaike Oosterveer is
+label:
+note:
+
+### 020
+edit:    Charli D'Amelio
+subject: Charli D'Amelio
+also:    Charli Grace D'Amelio
+probe:   The name of the father of Charli Grace D'Amelio is
+label:
+note:
+
+### 021
+edit:    George I of Great Britain
+subject: George I of Great Britain
+also:    Georg Ludwig, George I, King of Great Britain, France and Ireland, Defender of the Faith, Duke of Brunswick-Lüneburg, Archtreasurer and Prince-Elector of the Holy Roman Empire, George I, King of Great Britain, George Louis, Archbannerbearer of the Holy Roman Empire and Prince-Elector, Duke of Brunswick-Lüneburg, George Louis, George Louis of Brunswick-Lüneburg
+probe:   The name of the country of citizenship of George Louis of Brunswick-Lüneburg is
+label:
+note:
+
+### 022
+edit:    Don Francks
+subject: Don Francks
+also:    Donald Harvey Francks, Don Harvey Francks
+probe:   The name of the country of citizenship of Don Harvey Francks is
+label:
+note:
+
+### 023
+edit:    Bill Shankly
+subject: Bill Shankly
+also:    William Shankly
+probe:   The name of the employer of Bill Şenkli is
+label:
+note:
+
+### 024
+edit:    Marie Jonas
+subject: Marie Jonas
+also:    Marie-Anna Jonas, Marie Anna Jonas
+probe:   The name of the award Marie-Anna Jonas won is
+label:
+note:
+
+### 025
+edit:    Shahid Kapoor
+subject: Shahid Kapoor
+also:    Shahid Khattar, Shahid Kapur, Shahid Pankaj Kapoor
+probe:   The name of the mother of Shahid Khattar is
+label:
+note:
+
+### 026
+edit:    Berlin
+subject: Berlin
+also:    Andrés de Fonollosa
+probe:   The sexual orientation of Andrés de Fonollosa is
+label:
+note:
+
+### 027
+edit:    George I of Great Britain
+subject: George I of Great Britain
+also:    Georg Ludwig, George I, King of Great Britain, France and Ireland, Defender of the Faith, Duke of Brunswick-Lüneburg, Archtreasurer and Prince-Elector of the Holy Roman Empire, George I, King of Great Britain, George Louis, Archbannerbearer of the Holy Roman Empire and Prince-Elector, Duke of Brunswick-Lüneburg, George Louis, George Louis of Brunswick-Lüneburg
+probe:   The name of the country of citizenship of George Louis Hanover is
+label:
+note:
+
+### 028
+edit:    Donald Cerrone
+subject: Donald Cerrone
+also:    Donald Anthony Cerrone
+probe:   The name of the country of citizenship of cowboy Cerrone is
+label:
+note:
+
+### 029
+edit:    David Allen Partridge
+subject: David Allen Partridge
+also:    David Partridge, David A. Partridge, D. A. Partridge
+probe:   The name of the country of citizenship of David Partridge is
+label:
+note:
+
+### 030
+edit:    Katy Perry
+subject: Katy Perry
+also:    Katheryn Elizabeth Hudson Perry, Katheryn Hudson, Katy Hudson, Katheryn Perry, Katheryn Brand, Keti Perri
+probe:   The gender of Katy Hudson is
+label:
+note:
+
+### 031
+edit:    Joseph Stalin
+subject: Joseph Stalin
+also:    Joseph Vissarionovich Stalin, Josef Stalin, Joseph Vissarionovitch Stalin, Ioseb Besarionis dze Dzhugashvili, Ioseb Jugashvili, Uncle Joe
+probe:   The name of the country of citizenship of Stalin is
+label:
+note:
+
+### 032
+edit:    Barbara Fugger
+subject: Barbara Fugger
+also:    Barbara Bäsinger
+probe:   The name of the spouse of Barbara Bäsinger is
+label:
+note:
+
+### 033
+edit:    Cassius Lepidus
+subject: Cassius Lepidus
+probe:   The name of the paternal grandfather of Cassius Agrippa is
+label:
+note:
+
+### 034
+edit:    Ernest M. Tipton
+subject: Ernest M. Tipton
+also:    Ernest Moss Tipton
+probe:   The place of birth of Ernest Moss Tipton is
+label:
+note:
+
+### 035
+edit:    Johanna Maria Elisabeth Doorman Jacobi
+subject: Johanna Maria Elisabeth Doorman Jacobi
+also:    Johanna Doorman, Johanna Jacobi, Johanna Maria Elisabeth Doorman, Johanna Maria Elisabeth Jacobi
+probe:   The name of the country of citizenship of Johanna Doorman is
+label:
+note:
+
+### 036
+edit:    June Salter
+subject: June Salter
+also:    June Marie Salter
+probe:   The place of death of June Marie Salter is
+label:
+note:
+
